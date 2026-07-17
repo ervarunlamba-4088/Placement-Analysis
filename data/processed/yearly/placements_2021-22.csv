@@ -1,0 +1,104 @@
+Sr_No,Company,Comp,ETC,IT,Mech,Total_Placed,CTC_Lakh
+1,Amazon (Dublin),1,0,0,0,1,112.14
+2,Uber,2,0,0,0,2,60.0
+3,Microsoft,6,2,4,0,12,45.03
+4,Amazon,5,2,1,0,8,44.15
+5,Cohesity,1,0,0,0,1,39.28
+6,Voltron Data,1,0,0,0,1,39.0
+7,Codenation,0,0,0,0,0,36.5
+8,Gojek,1,0,0,0,1,32.65
+9,Bharat Pe,1,0,0,0,1,32.0
+10,Meesho,1,0,0,0,1,30.6
+11,Commvault,1,1,0,0,2,30.5
+12,Amica Financial Technologies,1,0,0,0,1,29.0
+13,FinIQ Lev 1,1,0,0,0,1,23.0
+14,GroupOn,1,0,0,0,1,23.0
+15,Google,2,0,0,0,2,22.4
+16,Avalara,0,0,1,0,1,22.0
+17,IndMoney,1,0,0,0,1,21.0
+18,Bikayi,0,0,1,0,1,20.0
+19,Goldman Sachs,3,0,2,0,5,20.0
+20,Zomato,0,0,1,0,1,20.0
+21,Deutsche India,10,1,1,0,12,19.6
+22,Lowes India,0,1,2,0,3,19.34
+23,Solytics Partners,1,1,2,0,4,19.05
+24,Pubmatic,5,0,0,0,5,17.63
+25,BNY Mellon,4,0,2,0,6,17.34
+26,Paytm,23,0,12,0,35,16.0
+27,Turtlemint,3,2,2,0,7,16.0
+28,FinIQ Lev 2,1,0,1,0,2,15.0
+29,Credit Suisse,3,0,6,0,9,13.59
+30,Target Tech,2,0,0,0,2,13.3
+31,Tavisca,14,0,4,0,18,13.0
+32,ZS Associates,10,6,5,4,25,12.85
+33,Miniorange,1,6,0,3,10,12.0
+34,eQ Technologic Lev 1,1,0,2,0,3,11.76
+35,Veritas,2,0,0,0,2,11.75
+36,Accolite,3,3,1,0,7,11.0
+37,Payreference,2,0,0,0,2,11.0
+38,Sahaj Software,3,0,0,0,3,10.52
+39,eQ Technologic Lev 2,1,2,0,0,3,10.22
+40,Teradata,0,0,0,0,0,10.11
+41,Connectwise,1,0,2,0,3,10.0
+42,FIGmd Lev 1,1,0,1,0,2,10.0
+43,Optum,0,1,2,0,3,10.0
+44,Publicis Sapient,1,1,1,0,3,10.0
+45,Q Blocks Technologies,1,0,0,0,1,10.0
+46,UBS,3,0,0,0,3,10.0
+47,Infosys Lev 1,1,0,1,0,2,9.5
+48,HSBC,1,0,2,0,3,9.0
+49,Schlumberger,0,0,1,0,1,8.8
+50,Intellipaat,0,0,0,1,1,8.65
+51,Quantiphi,9,7,5,3,24,8.5
+52,Ugam Solutions,0,2,1,7,10,8.5
+53,Oracle Fin Serv S/w,2,6,0,2,10,8.23
+54,Mindbody,2,0,2,0,4,8.04
+55,FIGmd Lev 2,5,2,1,0,8,8.0
+56,L&T Infotech Lev 3,4,0,0,0,4,8.0
+57,Mindstix,2,0,0,0,2,8.0
+58,Principal Global,0,0,0,2,2,8.0
+59,Tally Solutions,0,1,0,0,1,8.0
+60,Deloitte,5,8,6,6,25,7.6
+61,Persistent Lev 1,4,3,1,0,8,7.5
+62,Ubisoft,0,0,0,0,0,7.5
+63,Interleap,1,0,0,0,1,7.2
+64,Accops,2,3,1,3,9,7.0
+65,Blueconch,0,0,0,0,0,7.0
+66,Presidio,0,0,0,0,0,7.0
+67,TCS Digital,2,2,2,1,6,7.0
+68,Jaro Education,0,1,0,0,1,6.6
+69,Accenture Adv ASE,0,2,0,0,2,6.5
+70,Citius Tech,0,0,1,0,1,6.5
+71,Clarivate,0,1,0,0,1,6.5
+72,Hitachi,1,0,0,0,1,6.5
+73,L&T Infotech Lev 2,0,1,0,2,3,6.5
+74,Infosys Lev 2,2,2,0,0,4,6.25
+75,BYJU's,0,0,0,3,3,6.0
+76,Deltax,0,0,0,0,0,6.0
+77,Ganitinc,0,0,0,2,2,6.0
+78,HFCL,0,2,0,0,2,6.0
+79,Tata Electronics,0,0,0,1,1,6.0
+80,Technip FMC,0,0,0,2,2,6.0
+81,Godrej,0,0,0,1,1,5.5
+82,Yardi Software,1,0,0,0,1,5.5
+83,Schaeffler,0,0,0,1,1,5.25
+84,CC Tech,0,0,0,1,1,5.0
+85,L&T Infotech Lev 1,0,0,0,2,2,5.0
+86,Renishaw,0,0,0,1,1,5.0
+87,Rudder Analytics,0,0,0,1,1,4.8
+88,Persistent Lev 2,17,9,7,0,33,4.71
+89,Accenture ASE,1,2,0,6,9,4.5
+90,Blue Flame,1,1,0,0,2,4.5
+91,RIA Advisory,0,1,1,0,2,4.5
+92,The Math Company PPT,0,0,0,3,3,4.5
+93,HCL,1,0,0,0,1,4.25
+94,Cognizant GenC,0,1,1,8,10,4.0
+95,GOMO Group,0,0,0,0,0,4.0
+96,Mindtree,1,0,0,1,2,4.0
+97,Torrent Gas,0,0,0,1,1,4.0
+98,Capgemini,0,0,0,3,3,3.8
+99,Lentra,0,0,1,0,1,3.8
+100,Infosys Lev 3,1,0,1,0,2,3.6
+101,KPIT Technologies,0,0,0,1,1,3.6
+102,Tata Elxsi,0,0,1,0,1,3.5
+103,TCS Ninja,3,3,0,5,12,3.4

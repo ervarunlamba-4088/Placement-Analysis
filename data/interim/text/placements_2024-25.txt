@@ -1,0 +1,217 @@
+      COMPANIES WHICH CONDUCTED RECRUITMENT FOR B.E 2024-25 BATCH
+
+
+                                                                 CTC (Rs
+Sr No Name of the Firm         Comp   E&TC   IT   Mech   Total
+                                                                 in Lakh)
+  1    Google                   0      0     1      0      1      59.35
+
+  2    Microsoft                0      1     0      1      2      51.00
+
+  3    Amazon                   6      0     0      0      6      46.38
+
+  4    Flipkart                 1      0     0      0      1      32.58
+
+  5    Keychain                 1      0     0      0     1       32.00
+
+  6    Sharechat                0      0     1      0     1       25.00
+
+  7    Walmart                  1      1     0      0      2      22.60
+
+  8    Groww                    1      0     0      0      1        21.00
+
+  9    Juspay                   1      0     0      0     1       21.00
+
+ 10    Deutsche India           7      0     3      0     10        20.21
+
+ 11    Fanatics                 1      0     0      0      1      18.00
+
+ 12    FPL Technologies         1      1     0      0      2      16.20
+
+ 13    Tarana Wireles           0      2     0      0      2      16.00
+
+ 14    Mindtickle               0      0     1      0      1      15.00
+
+ 15    Espressif                0      2     0      0      2        14.60
+
+ 16    eQ Technologic           0      0     0      0      0      13.88
+
+ 17    ZS Associates            10     9     4      1     24      13.66
+
+ 18    Mastercard               6      1     2      0      9      13.40
+
+ 19    Pubmatic                 0      0     0      0      0        13.39
+
+ 20    Barclays                 2      0     1      0      3      13.00
+
+ 21    Forma                    0      0     0      0      0      13.00
+
+ 22    Tally Solutions          2      1     1      0      4      12.98
+
+ 23    Fyle Technologies        0      1     0      0      1      12.86
+
+ 24    UBS                      3      0     2      0      5      12.50
+
+ 25    Josh Technology (POD)    0      0     0      0      0      12.30
+
+ 26    Accops Lev 1             2      0     0      0      2      12.00
+
+ 27    Aspect Ratio             0      2     0      0      2        12.00
+
+ 28    MSD Pharmaceuticals      1      2     1      0      4      12.00
+
+ 29    OpenGov                  0      2     0      0      2      11.50
+COMPANIES WHICH CONDUCTED RECRUITMENT FOR B.E 2024-25 BATCH
+
+
+                                                                   CTC (Rs
+Sr No Name of the Firm           Comp   E&TC   IT   Mech   Total
+                                                                   in Lakh)
+ 30   Thoughtworks                0      0     1     0      1       11.10
+
+ 31   PrimaSpot                   1      1     0     0       2      11.00
+
+ 32   Connectwise                 4      0     0     0       4      10.00
+
+ 33   Dapplooker                  1      0     0     0       1      10.00
+
+ 34   Havells                     1      1     2     0       4      10.00
+
+ 35   SAS Research & Develop      11     0     2     0      13      10.00
+
+ 36   Fractal Analytics           0      1     0     0       1       9.50
+
+ 37   Oracle Fin Software Serv    7      5     7     0      19       9.35
+
+ 38   Data Axle                   1      1     3     0       5       9.25
+
+ 39   Beghou Consulting           0      3     0     0       3       9.13
+
+ 40   Accops Lev 2                0      0     1     1       2       9.00
+
+ 41   HSBC                        6      0     3     0       9       9.00
+
+ 42   Promobi Technologies        1      0     2     0       3       9.00
+
+ 43   Varian                      3      0     0     0       3       9.00
+
+ 44   Oceaneering                 0      0     0     2       2       8.88
+
+ 45   Helpshift Technologies      1      1     0     0       2       8.50
+
+ 46   Quantiphi                   7      0     1     0       8       8.50
+
+ 47   Technip FMC                 0      0     0     3       3       8.17
+
+ 48   HashedIn                    1      0     0     0       1       8.10
+
+ 49   Accolite                    2      0     0     0       2       8.00
+
+ 50   Arconnet                    6      0     0     0       6       8.00
+
+ 51   Mahindra & Mahindra         0      0     0     0       0       8.00
+
+ 52   Principal Global            1      4     0     0       5       8.00
+
+ 53   Sarvatra                    7      1     1     0       9       8.00
+
+ 54   Sedemac Mechatronics        0      1     0     0       1       8.00
+
+ 55   Vidyalai                    0      1     0     0       1       8.00
+
+ 56   Josh Software               0      1     1     0       2       7.85
+
+ 57   Godrej                      0      0     0     2       2       7.75
+COMPANIES WHICH CONDUCTED RECRUITMENT FOR B.E 2024-25 BATCH
+
+
+                                                                    CTC (Rs
+Sr No Name of the Firm            Comp   E&TC   IT   Mech   Total
+                                                                    in Lakh)
+ 58   Deloitte                     8      4     2     0      14       7.60
+
+ 59   Infraspec                    0      1     2     0      3        7.60
+
+ 60   Kirloskar Oil Engines Ltd    0      0     0     2       2       7.26
+
+ 61   Solytics Partners Lev 1      1      2     2     1       6       7.25
+
+ 62   Western Union                1      6     0     0       7       7.25
+
+ 63   Cognida                      0      0     0     0       0       7.00
+
+ 64   Equifax                      2      2     0     0       4       7.00
+
+ 65   Geminus Tech                 3      2     0     0       5       7.00
+
+ 66   Qualys                       2      0     1     0       3       7.00
+
+ 67   Tata Technologies            2      0     5     9      16       7.00
+
+ 68   TCS Digital                  2      0     0     0       2       7.00
+
+ 69   NYEI Design                  0      0     0     3       3       6.60
+
+ 70   Equip9                       0      0     0     0       0       6.50
+
+ 71   L&T                          0      0     0     3       3       6.50
+
+ 72   Markytics                    2      2     1     0       5       6.46
+
+ 73   Asahi India Glass Ltd        0      0     0     0       0       6.00
+
+ 74   Fanuc India                  0      0     0     0       0       6.00
+
+ 75   Mindstix                     0      0     0     0       0       6.00
+
+ 76   Rolling Arrays               1      0     1     0       2       6.00
+
+ 77   Vanderlande                  0      0     0     3       3       6.00
+
+ 78   Vyom Drones (P) Ltd          0      0     0     1       1       6.00
+
+ 79   Burns & McDonnell            0      0     0     0       0       5.60
+
+ 80   Sidel                        0      0     0     0       0       5.50
+
+ 81   Academor                     0      1     0     1       2       5.00
+
+ 82   Sasken Communications        0      2     0     0       2       5.00
+
+ 83   Eka Mobility                 0      0     0     6       6       4.80
+
+ 84   Accenture                    9      14    2     2      27       4.50
+
+ 85   Kirloskar Ferrous            0      0     0     1       1       4.50
+
+ 86   Laser Technologies           0      0     0     1      1        4.50
+       COMPANIES WHICH CONDUCTED RECRUITMENT FOR B.E 2024-25 BATCH
+
+                                                                  CTC (Rs
+Sr No Name of the Firm          Comp   E&TC   IT   Mech   Total
+                                                                  in Lakh)
+ 87   Capgemini                  7      4     1     0      12        4.25
+
+ 88   Inteva                     0      0     0     2       2       4.25
+
+ 89   Accops Lev 3               1      7     0     0       8       4.00
+
+ 90   Avaali Solutions           1      0     0     0       1       4.00
+
+ 91   Cognizant Tech Solns       2      3     1     2       8       4.00
+
+ 92   Solytics Partners Lev 2    0      1     0     0       1       4.00
+
+ 93   Lumax                      0      1     0     0       1       3.80
+
+ 94   Sagar Defence              0      1     0     3       4       3.75
+
+ 95   Excelr                     0      3     1     0       1       3.50
+ 96   TCS Ninja                  5      17    4     0      26        3.30
+
+ 97   Neilsoft                   0      0     0     1       1       3.00
+
+      Tickoo Institute of
+ 98                              0      0     0     0       0       3.00
+      Emerging Technologies
+

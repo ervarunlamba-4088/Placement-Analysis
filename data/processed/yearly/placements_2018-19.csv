@@ -1,0 +1,78 @@
+Sr_No,Company,Comp,ETC,IT,Mech,Total_Placed,CTC_Lakh
+1,3DPLM (Dassault Systemes),1,0,1,0,2,5.5
+2,Accops Systems (P) Ltd,3,0,0,0,3,8.0
+3,Alfa Laval,0,0,0,3,3,3.0
+4,Amadeus,1,0,0,0,1,8.35
+5,Amazon,3,0,3,0,6,28.0
+6,Amdocs,0,1,0,0,1,3.85
+7,Aspiring Minds R&DE,1,0,0,0,1,11.0
+8,Atos India,0,5,1,0,6,3.1
+9,Barclays,10,0,11,0,21,8.0
+10,Blue Bricks,1,0,1,0,2,6.91
+11,Capgemini,0,14,2,3,19,3.8
+12,Coffee Day,0,0,1,2,3,3.4
+13,Continental,0,6,0,0,6,5.0
+14,Deloitte,2,10,7,4,23,6.2
+15,Deloitte India,0,5,0,0,5,6.2
+16,Deltax,0,0,0,0,0,5.0
+17,Eleation,0,0,0,0,0,2.4
+18,FIGmd (Level 1),1,0,1,0,2,11.0
+19,FIGmd (Level 2),3,0,1,0,4,7.0
+20,FIGmd (Level 3),2,1,3,0,6,5.5
+21,FL Smidth,0,0,0,2,2,4.5
+22,Forbes Marshall,0,0,0,2,2,6.0
+23,Godrej,0,0,0,3,3,5.5
+24,Hashmap (Premium),0,0,2,0,2,7.0
+25,Hashmap (Standard),2,0,2,0,4,5.0
+26,Himachal Futuristic Communication Ltd,0,2,0,0,2,6.0
+27,HSBC (Premium),4,0,1,0,5,12.0
+28,HSBC (Standard),0,2,3,0,5,7.0
+29,Ignite Solutions,0,0,0,0,0,3.3
+30,Infosys,0,1,0,0,1,3.6
+31,ION Trading,1,0,2,0,3,12.0
+32,Jaro Education,0,0,0,0,0,12.0
+33,KPIT,1,1,1,0,3,5.5
+34,L&T Infotech,0,0,0,1,1,4.18
+35,Mahindra,0,0,0,1,1,6.2
+36,Medcords,3,0,0,0,3,7.2
+37,Merkle Sokrati,0,0,0,0,0,4.4
+38,Microsoft,1,0,0,0,1,39.0
+39,MiniOrange,0,0,3,0,3,6.5
+40,Mtatva,2,0,0,0,2,20.0
+41,Mu Sigma,0,0,0,1,1,7.0
+42,MyGate,0,0,0,0,0,4.0
+43,Nineleaps,0,1,0,0,1,4.5
+44,Oracle CGBU,7,1,7,0,15,9.0
+45,Oracle Financial Serv S/W,3,7,5,0,15,6.4
+46,Oracle GBU,2,0,1,0,3,9.0
+47,Persistent Systems (Navyuva),4,0,4,0,8,4.41
+48,Persistent Systems (Viveka),2,0,0,0,2,6.41
+49,Praj Industries,0,0,0,1,1,3.75
+50,Quantiphi (Premium),7,1,2,0,10,7.5
+51,Quantiphi (Standard),3,2,2,1,8,6.5
+52,Renishaw,0,0,0,1,1,5.0
+53,Robert Bosch Engg,0,17,1,0,18,5.0
+54,Saint Gobain,0,0,0,0,0,5.26
+55,Samsung R&D,2,0,0,0,2,7.5
+56,Sci-com Engineering,0,1,0,0,1,2.7
+57,Screen Magic,0,2,0,0,2,4.0
+58,Sids Farms,0,0,0,0,0,3.1
+59,Societe Generale,1,0,0,0,1,17.51
+60,Tata Technologies,0,2,0,3,5,4.0
+61,Tavisca,0,1,1,0,2,5.5
+62,TCS Digital,8,2,2,0,12,7.0
+63,TCS Ninja,7,31,8,5,51,3.37
+64,Technip FMC,0,0,0,5,5,6.0
+65,Techracers,0,0,3,0,3,5.15
+66,TIAA,0,0,2,0,2,7.0
+67,Udchalo/ Upcurve Software,1,0,3,0,4,12.0
+68,Value Labs,0,2,0,0,2,5.3
+69,Varroc,0,0,0,2,2,4.0
+70,Visteon,1,0,1,0,2,5.0
+71,Vodafone GBIS,0,1,0,1,2,4.25
+72,Vodafone India Services,0,4,1,0,5,4.25
+73,Wabco,0,0,0,1,1,5.5
+74,Winjit Technologies,0,0,2,0,2,7.0
+75,ZS Associates,5,6,4,1,16,6.53
+76,ZS Associates (Data Science),2,0,0,0,2,12.18
+77,Zycus Infotech,0,0,0,0,0,6.5

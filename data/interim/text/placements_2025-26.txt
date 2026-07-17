@@ -1,0 +1,252 @@
+COMPANIES WHICH CONDUCTED RECRUITMENT FOR B.E 2025-26 BATCH
+
+
+
+                                                             CTC
+Sr
+      Name of the Firm    Comp   E&TC   IT   Mech   Total   (Rs in
+No
+                                                            Lakhs)
+1    Zomato (Eternal)      0      1     0     0      1      56.00
+
+2    Microsoft             1      0     0     0      1      51.00
+
+3    Google                1      1     0     0      2      38.75
+
+4    Linkedin              1      0     0     0      1      37.00
+
+5    Apple                 2      0     0     0      2      36.93
+
+6    Keychain              1      0     0     0      1      32.00
+
+7    Amazon                1      1     2     0      4      29.53
+
+8    Zendesk               1      0     0     0      1      26.00
+
+9    CRED                  0      1     0     0      1      24.00
+
+10   Deutsche Bank         0      0     1     0      1      22.08
+
+11   Commvault             0      0     0     0      0      22.00
+
+12   Oracle Global DEV     1      3     0     0      4      21.90
+
+13   Floqast               4      0     0     0      4      20.50
+
+14   Zanskar               1      0     1     0      2      20.00
+
+15   JP Morgan             1      0     0     0      1      19.75
+
+16   Espressif             1      2     0     0      3      18.90
+
+17   Mindtickle            3      0     1     0      4      18.50
+
+18   Citi Corp Services    3      4     5     0      12     18.00
+
+19   FPL                   2      0     0     0      2      16.20
+
+20   Addepar               1      0     0     0      1      16.00
+
+21   Ittiam                2      0     1     0      3      16.00
+
+22   Tarana Wireless       0      2     0     0      2      16.00
+
+23   Media.net             0      0     0     0      0      14.50
+
+24   ZS Associates         13     14    6     6      39     14.15
+
+25   eQTechnologic         3      0     2     0      5      14.03
+
+26   Tally Solutions       1      2     2     0      5      13.74
+
+27   Barclays              4      4     3     0      11     13.50
+     Josh Technology -
+28                         0      0     0     0      0      13.48
+     SDE
+29   Mastercard            11     4     5     0      20     13.40
+
+30   Pubmatic              0      0     0     0      0      13.27
+COMPANIES WHICH CONDUCTED RECRUITMENT FOR B.E 2025-26 BATCH
+
+
+
+                                                              CTC
+Sr
+      Name of the Firm     Comp   E&TC   IT   Mech   Total   (Rs in
+No
+                                                             Lakhs)
+31   Big Binary             0      0     0     0      0      13.00
+
+32   UKG                    3      0     2     0      5      12.70
+
+33   info jade Level 1      0      0     1     0      1      12.50
+
+34   UBS                    5      1     0     0      6      12.50
+
+35   Alliance Bernstein     1      0     0     0      1      12.17
+
+36   Accops                 0      0     0     0      0      12.00
+
+37   Indus AI               0      0     0     2      2      12.00
+
+38   Merck (MSD)            3      1     0     1      5      12.00
+
+39   Contentstack           1      0     0     0      1      11.77
+
+40   Amgen                  1      0     3     0      4      11.00
+     Eva Ad Ventures Pvt
+41                          0      1     0     0      1      11.00
+     Ltd
+42   info jade Level 2      0      2     0     0      2      11.00
+
+43   Primaspot              0      0     0     0      0      11.00
+
+44   Ideas                  2      0     1     0      3      10.50
+
+45   rocket Software        2      0     1     0      3      10.50
+
+46   Jaro Education         0      0     0     0      0      10.16
+
+47   My HQ                  0      3     1     0      4      10.00
+
+48   SAS R&D                0      0     0     0      0      10.00
+     Oracle Financial
+49                          7      0     2     0      9       9.82
+     Services (Conslt)
+50   Solytics Level 1       0      5     2     3      10      9.25
+
+51   TCS Prime              0      0     0     2      2       9.09
+
+52   AGDATA                 1      1     1     0      3       9.00
+
+53   Siemens                0      0     0     1      1       9.00
+
+54   Quantiphi              0      0     0     0      0       8.50
+
+55   hasdein                0      0     0     0      0       8.10
+
+56   Caizin                 4      0     2     0      6       8.00
+
+57   Havells                1      1     0     0      2       8.00
+
+58   Icertis                0      1     0     0      1       8.00
+
+59   Infraspec              0      1     1     0      2       8.00
+COMPANIES WHICH CONDUCTED RECRUITMENT FOR B.E 2025-26 BATCH
+
+                                                               CTC
+Sr
+      Name of the Firm      Comp   E&TC   IT   Mech   Total   (Rs in
+No
+                                                              Lakhs)
+60   Morphing Machine        0      0     0     0      0       8.00
+
+61   Principal Global        0      1     0     0      1       8.00
+
+62   Sarvatra                4      4     0     0      8       8.00
+
+63   Godrej                  0      0     0     0      0       7.87
+
+64   Josh Software           0      0     0     0      0       7.85
+
+65   Technip FMC             0      0     0     6      6       7.70
+
+66   Deloitte                3      2     2     0      7       7.60
+
+67   Reliance                0      0     0     2      2       7.50
+
+68   Revature                1      0     0     0      1       7.50
+
+69   Western Union           1      6     3     0      10      7.25
+
+70   VE Commercial           0      0     0     1      1       7.20
+
+71   Geminus tech            2      0     0     0      2       7.10
+
+72   TCS Digital             1      3     0     1      5       7.09
+
+73   Equifax Level 1         0      0     1     0      1       7.00
+
+74   Proteus                 0      1     0     0      1       7.00
+
+75   Sail Point              4      4     2     0      10      7.00
+
+76   Sensata                 0      4     0     0      4       7.00
+
+77   Solytics Level 2        2      3     2     0      7       7.00
+
+78   Tata Technologies       0      4     0     4      8       7.00
+
+79   Weskill                 4      1     1     0      6       7.00
+
+80   L&T                     0      0     0     4      4       6.60
+
+81   NYEI                    0      0     0     1      1       6.60
+
+82   Qualys                  4      0     1     0      5       6.50
+
+83   SkipperX                0      4     1     0      5       6.50
+
+84   Allen                   1      2     0     0      3       6.00
+
+85   Launched Global         0      1     0     0      1       6.00
+     Prodap Solutions
+86                           0      2     0     0      2       6.00
+     Level 1
+87   Sedemac                 0      0     0     1      1       6.00
+     Delatestates Profile
+88                           0      0     0     0      0       5.63
+     2
+89   Engie                   2      0     0     0      2       5.50
+
+90   JSW                     0      0     0     6      6       5.50
+COMPANIES WHICH CONDUCTED RECRUITMENT FOR B.E 2025-26 BATCH
+
+
+
+                                                                CTC
+Sr
+       Name of the Firm      Comp   E&TC   IT   Mech   Total   (Rs in
+No
+                                                               Lakhs)
+91    Equifax Level 2         0      0     0     0      0       5.40
+
+92    Eleation                0      0     0     0      0       5.40
+      Josh Technology -
+93                            0      0     0     0      0       5.39
+      SQA
+      Delatestates Profile
+94                            0      1     0     0      1       5.38
+      1
+95    ICICI                   0      6     2     0      8       5.00
+
+96    Bluevine                0      0     0     0      0       4.80
+
+97    Force Motors            0      0     0     1      1       4.80
+
+98    Duncanengg              0      0     0     1      1       4.50
+
+99    Godigit                 1      0     0     0      1       4.50
+
+100   Kirloskar Ferrous       0      0     0     0      0       4.50
+
+101   SHL                     1      0     0     0      1       4.50
+
+102   Capgemini               2      4     2     0      8       4.25
+
+103   JLL Mes Interns         0      3     0     2      5       4.25
+
+104   Aviotron Aerospace      0      7     0     6      13      4.20
+      JLL Engineering
+105                           0      1     0     2      3       4.00
+      Interns
+106   Neova solutions         0      0     0     0      0       4.00
+      Prodap Solutions
+107                           3      0     0     0      3       4.00
+      Level 2
+108   Sagar Defence           0      0     0     6      6       4.00
+
+109   Skillvedant             2      6     2     0      0       4.00
+
+110   TCS Ninja               2      10    1     0      13      3.46
+

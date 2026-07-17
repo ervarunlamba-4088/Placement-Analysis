@@ -1,0 +1,99 @@
+          FIRMS WHICH CONDUCTED CAMPUS RECRUITMENT: B.E 2022-23 BATCH
+
+Sr No   Name of the Firm                  No of Students Placed           CTC incl RSUs
+                                  Comp   E&TC      IT     Mech    Total    (Rs in Lakh)
+   1    Dreamplug (CRED)            2      0       2       0       4          52.00
+   2    Google                      2      0       1       0       3          49.00
+   3    Microsoft                   6      0       2       0       8          48.00
+   4    Trilogy                     0      0       0       0       0          36.50
+   5    Druva Data Solutions        3      0       1       0       4          27.00
+   6    Cisco                       1      0       0       0       1          24.74
+   7    Goldman Sachs               0      2       1       0       3          24.00
+   8    Rapido Bike                 1      0       0       0       1          23.00
+   9    BNY Mellon                  8      2       4       0       14         21.64
+  10    Fanatics                    2      0       0       0       2          20.00
+  11    Deutsche India              6      6       3       0       15         19.63
+  12    Lowes India                 0      0       2       0       2          18.37
+  13    Atomberg                    0      3       0       0       3          18.00
+  14    American Express            2      0       1       0       3          17.78
+  15    Atlassian                   0      0       0       0       0          16.83
+  16    Ittiam Systems              2      1       0       0       3          16.00
+  17    Veritas                     3      0       0       0       3          15.97
+  18    FinIQ                       2      0       1       0       3          15.00
+  19    Turtlemint                  1      1       1       0       3          15.00
+  20    Source One                  1      0       0       0       1          14.00
+  21    ZS Associates               18    11       9       25      63         13.66
+  22    Credit Suisse               6      0       4       0       10         13.59
+  23    Sahaj Software              0      1       0       0       1          13.04
+  24    UBS                         9      1       2       0       12         12.50
+  25    Searce (SE)                 0      1       0       0       1          12.50
+  26    Trading Technologies        1      0       1       0       2          12.00
+  27    eQ Technologic              1      0       0       0       1          11.60
+  28    Barclays                    2      1       0       0       3          11.50
+  29    Tally Solutions             3      0       2       0       5          11.33
+  30    Optum                       0      1       0       0       1          11.20
+  31    Accolite                    3      1       0       0       4          11.00
+  32    Searce (DE)                 0      1       0       0       1          11.00
+  33    Pieriandx                   0      0       1       0       1          11.00
+  34    Kylas                       0      0       0       0       0          10.68
+  35    RIA Advisory (Software Devp) 2     0       1       0       3          10.50
+  36    Connectwise                 1      0       0       0       1          10.00
+  37    Telstra                     4      0       0       0       4          10.00
+Sr No   Name of the Firm                     No of Students Placed           CTC incl RSUs
+                                     Comp   E&TC      IT     Mech    Total    (Rs in Lakh)
+  38    Schlumberger                  2       0       0       0       2          9.58
+  39    Infosys                       2       0       0       0       2          9.50
+  40    Varian                        3       0       0       0       3          9.45
+  41    Beghou                        0       0       0       0       0          9.12
+  42    HHA Exchange                  5       1       1       0       7          9.00
+  43    Transunion                    2       1       2       0       5          9.00
+  44    HSBC                          1       0       0       0       1          9.00
+  45    Oracle Financial Services     1       6       7       7       21         8.88
+  46    Quantiphi                     4       1       1       5       11         8.50
+  47    Varasi                        2       0       0       0       2          8.44
+  48    Principal Global Services     2       0       3       0       5          8.00
+  49    RIA Advisory (Assoc Cons)     0       1       0       0       1          8.00
+  50    Sterlite Technologies         0       0       0       3       3          8.00
+  51    Promobi                       0       0       0       0       0          8.00
+  52    Nihilent                      1       0       0       0       1          8.00
+  53    Helpshift                     4       0       1       0       5          8.00
+  54    Fyndna                        0       0       1       0       1          8.00
+  55    Lumiq                         0       0       0       0       0          8.00
+  56    TVS Motors                    0       0       0       0       0          8.00
+  57    Deloitte                      4       1       1       3       9          7.60
+  58    Cotiviti                      0       0       0       0       0          7.50
+  59    Inteliipaat                   1       0       0       0       1          7.25
+  60    TCS Digital                   3       1       0       3       7          7.00
+  61    Bosch Global Software Lev1    1       6       1       0       8          7.00
+  62    Sensata                       0       3       0       0       3          7.00
+  63    Accops                        3       2       2       2       9          7.00
+  64    Blueconch                     1       2       0       0       3          7.00
+  65    Byju's                        1       0       0       0       1          7.00
+  66    Technip FMC                   0       0       0       2       2          6.91
+  67    Renishaw                      0       0       0       0       0          6.50
+  68    Comviva                       0       1       2       0       3          6.50
+  69    Planet Spark                  0       0       0       0       0          6.50
+  70    Matter Motor Works            0       0       0       1       1          6.00
+  71    Loyalty Juggernaut            0       0       0       0       0          6.00
+  72    Capgemini                     0       0       0       1       1          5.75
+  73    Renata                        0       0       0       3       3          5.50
+  74    JSW                           0       0       0       1       1          5.50
+  75    Godrej                        0       0       0       0       0          5.50
+  76    Amdocs                        0       0       1       0       1          5.30
+Sr No   Name of the Firm                      No of Students Placed           CTC incl RSUs
+                                      Comp   E&TC      IT     Mech    Total    (Rs in Lakh)
+  77    Bosch Global Software Lev2     1       3       0       0       4          5.00
+  78    Persistent Systems             0       0       1       0       1          5.00
+  79    Trinamix                       0       0       0       0       0          5.00
+  80    Cognizant GenC Elevate         0       0       1       1       2          4.25
+  81    L&T Infotech                   1       1       0       0       2          4.00
+  82    Cognizant GenC                 0       0       2       2       4          4.00
+  83    L&T Technology Services        2       1       0       1       4          4.00
+  84    Aviotron Aerospace             0       0       0       1       1          3.60
+  85    Tata Elxsi                     0       0       0       0       0          3.50
+  86    TCS Ninja                      2       3       2       6       13         3.40
+  87    L-Cube Innovative Solutions    1       0       0       1       2          3.00
+  88    Agrosonic Solutions            0       0       0       0       0          3.00
+  89    Paras Defence & Space Tech 0           0       0       1       1          3.00
+  90    Mercedes Benz Silver Star      0       0       0       1       1          3.00
+

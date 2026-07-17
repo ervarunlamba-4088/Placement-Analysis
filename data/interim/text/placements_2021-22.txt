@@ -1,0 +1,108 @@
+                  FIRMS WHICH CONDUCTED RECRUITMENT : B.E 2021-22 BATCH
+
+Sr No            Name of Firm                 No of Students Placed                CTC incl RSUs
+                                       Comp     E&TC        IT      Mech   Total    (Rs in LPA)
+ 1      Amazon (Dublin)                  1        0          0       0      1         112.14
+ 2      Uber                            2         0        0         0      2          60.00
+ 3      Microsoft                       6         2        4         0      12         45.03
+ 4      Amazon                          5         2        1         0      8          44.15
+ 5      Cohesity                        1         0        0         0      1          39.28
+ 6      Voltron Data                    1         0        0         0      1          39.00
+ 7      Codenation                      0         0        0         0      0          36.50
+ 8      Gojek                           1         0        0         0      1          32.65
+ 9      Bharat Pe                       1         0        0         0      1          32.00
+ 10     Meesho                          1         0        0         0      1          30.60
+ 11     Commvault                       1         1        0         0      2          30.50
+ 12     Amica Financial Technologies    1         0        0         0      1          29.00
+ 13     FinIQ Lev 1                     1         0        0         0      1          23.00
+ 14     GroupOn                         1         0        0         0      1          23.00
+ 15     Google                          2         0        0         0      2          22.40
+ 16     Avalara                         0         0        1         0      1          22.00
+ 17     IndMoney                        1         0        0         0      1          21.00
+ 18     Bikayi                          0         0        1         0      1          20.00
+ 19     Goldman Sachs                   3         0        2         0      5          20.00
+ 20     Zomato                          0         0        1         0       1         20.00
+ 21     Deutsche India                  10        1        1         0      12         19.60
+ 22     Lowes India                     0         1        2         0      3          19.34
+ 23     Solytics Partners               1         1        2         0      4          19.05
+ 24     Pubmatic                        5         0        0         0      5          17.63
+ 25     BNY Mellon                      4         0        2         0      6          17.34
+ 26     Paytm                           23        0        12        0      35         16.00
+ 27     Turtlemint                      3         2        2         0      7          16.00
+ 28     FinIQ Lev 2                     1         0        1         0      2          15.00
+ 29     Credit Suisse                   3         0        6         0      9          13.59
+ 30     Target Tech                     2         0        0         0      2          13.30
+ 31     Tavisca                         14        0        4         0      18         13.00
+ 32     ZS Associates                   10        6        5         4      25         12.85
+ 33     Miniorange                      1         6        0         3      10         12.00
+ 34     eQ Technologic Lev 1            1         0        2         0      3          11.76
+ 35     Veritas                         2         0        0         0      2          11.75
+ 36     Accolite                        3         3        1         0      7          11.00
+ 37     Payreference                    2         0        0         0      2          11.00
+38   Sahaj Software          3   0   0   0   3    10.52
+39   eQ Technologic Lev 2    1   2   0   0   3    10.22
+40   Teradata                0   0   0   0   0    10.11
+41   Connectwise             1   0   2   0   3    10.00
+42   FIGmd Lev 1             1   0   1   0   2    10.00
+43   Optum                   0   1   2   0   3    10.00
+44   Publicis Sapient        1   1   1   0   3    10.00
+45   Q Blocks Technologies   1   0   0   0   1    10.00
+     UBS                     3   0   0   0   3    10.00
+46   Infosys Lev 1           1   0   1   0   2    9.50
+47   HSBC                    1   0   2   0   3    9.00
+48   Schlumberger            0   0   1   0   1    8.80
+49   Intellipaat             0   0   0   1   1    8.65
+50   Quantiphi               9   7   5   3   24   8.50
+51   Ugam Solutions          0   2   1   7   10   8.50
+52   Oracle Fin Serv S/w     2   6   0   2   10   8.23
+53   Mindbody                2   0   2   0   4    8.04
+54   FIGmd Lev 2             5   2   1   0   8    8.00
+55   L&T Infotech Lev 3      4   0   0   0   4    8.00
+56   Mindstix                2   0   0   0   2    8.00
+57   Principal Global        0   0   0   2   2    8.00
+58   Tally Solutions         0   1   0   0   1    8.00
+59   Deloitte                5   8   6   6   25   7.60
+60   Persistent Lev 1        4   3   1   0   8     7.5
+61   Ubisoft                 0   0   0   0   0    7.50
+62   Interleap               1   0   0   0   1    7.20
+63   Accops                  2   3   1   3   9    7.00
+64   Blueconch               0   0   0   0   0    7.00
+65   Presidio                0   0   0   0   0    7.00
+66   TCS Digital             2   2   2   1   6    7.00
+67   Jaro Education          0   1   0   0   1    6.60
+68   Accenture Adv ASE       0   2   0   0   2    6.50
+69   Citius Tech             0   0   1   0   1    6.50
+70   Clarivate               0   1   0   0   1    6.50
+71   Hitachi                 1   0   0   0   1    6.50
+72   L&T Infotech Lev 2      0   1   0   2   3    6.50
+73   Infosys Lev 2           2   2   0   0   4    6.25
+74   BYJU's                  0   0   0   3   3    6.00
+75   Deltax                  0   0   0   0   0    6.00
+76   Ganitinc                0   0   0   2   2    6.00
+77    HFCL                   0    2   0   0   2    6.00
+78    Tata Electronics       0    0   0   1   1    6.00
+79    Technip FMC            0    0   0   2   2    6.00
+80    Godrej                 0    0   0   1   1    5.50
+81    Yardi Software         1    0   0   0   1    5.50
+82    Schaeffler             0    0   0   1   1    5.25
+83    CC Tech                0    0   0   1   1    5.00
+84    L&T Infotech Lev 1     0    0   0   2   2    5.00
+85    Renishaw               0    0   0   1   1    5.00
+86    Rudder Analytics       0    0   0   1   1    4.80
+87    Persistent Lev 2       17   9   7   0   33   4.71
+88    Accenture ASE          1    2   0   6   9    4.50
+89    Blue Flame             1    1   0   0   2    4.50
+90    RIA Advisory           0    1   1   0   2    4.50
+91    The Math Company PPT   0    0   0   3   3    4.50
+92    HCL                    1    0   0   0   1    4.25
+93    Cognizant GenC         0    1   1   8   10   4.00
+94    GOMO Group             0    0   0   0   0    4.00
+95    Mindtree               1    0   0   1   2    4.00
+96    Torrent Gas            0    0   0   1   1    4.00
+97    Capgemini              0    0   0   3   3    3.80
+98    Lentra                 0    0   1   0   1    3.80
+99    Infosys Lev 3          1    0   1   0   2    3.60
+100   KPIT Technologies      0    0   0   1   1    3.60
+101   Tata Elxsi             0    0   1   0   1    3.50
+102   TCS Ninja              3    3   0   5   12   3.40
+

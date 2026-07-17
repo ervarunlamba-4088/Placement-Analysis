@@ -1,0 +1,88 @@
+Sr_No,Company,Comp,ETC,IT,Mech,Total_Placed,CTC_Lakh
+1,Accenture,5,6,2,4,17,4.5
+2,Accolite,1,3,1,0,5,10.0
+3,Accops,1,0,0,0,1,9.0
+4,Amazon,2,0,0,0,2,28.0
+5,Amdocs,0,0,0,0,0,4.0
+6,Apisero,0,0,2,0,2,5.1
+7,Avalara Technologies,3,0,1,0,4,22.0
+8,Betsol,1,0,0,0,1,4.5
+9,BNY Mellon,2,1,0,0,3,14.15
+10,BNY Mellon (2),1,0,0,0,1,17.34
+11,Byju's,0,1,0,1,2,5.0
+12,Capgemini Lev 1,1,0,1,0,2,6.8
+13,Capgemini Lev 2,11,11,5,14,41,3.8
+14,Chegg India (Part Time),4,1,1,8,14,3.6
+15,Coditas Solutions,0,1,0,0,1,3.6
+16,Cognizant,0,2,0,2,4,4.0
+17,Commvault,3,0,3,0,6,24.0
+18,Continuum,2,0,0,0,2,5.0
+19,Credit Suisse,3,0,3,0,6,12.0
+20,Crowdstrike,0,0,0,0,0,12.66
+21,Deloitte,2,3,2,0,7,7.6
+22,Deutsche Bank,7,2,1,0,10,19.6
+23,Endurance,0,0,0,0,0,4.0
+24,eQ Technologic,2,0,2,0,4,8.5
+25,FIGmd - Lev 1,2,0,0,0,2,12.0
+26,FIGmd - Lev 2,1,0,1,0,2,10.0
+27,FIGmd - Lev 3,8,0,0,0,8,8.0
+28,Focus Academy (FACE),1,1,0,2,4,7.0
+29,Godrej,0,0,0,0,2,5.5
+30,GOMO Group,0,0,0,2,2,4.0
+31,Google,0,0,1,0,1,20.45
+32,GRAB,1,0,0,0,1,15.0
+33,Hashmap,2,0,0,0,2,4.5
+34,HCL,0,1,0,0,1,3.5
+35,Helpshift,1,0,1,0,2,8.0
+36,Hitachi,1,0,0,0,1,6.5
+37,HSBC,3,3,1,0,7,7.0
+38,Icertis,3,0,3,0,6,8.0
+39,Infosys,1,2,1,3,7,3.6
+40,Intellipaat S/w Solns,0,1,0,0,1,5.54
+41,Intelliswift,0,0,0,0,0,4.5
+42,Kaar Technologies,0,0,0,0,0,6.5
+43,L&T Infotech (Lev 1),2,3,2,0,7,5.0
+44,L&T Infotech (Lev 3),0,0,2,0,2,10.0
+45,L&T Infotech Lev 2,1,0,1,0,2,6.5
+46,L&T Technology Services,3,5,1,0,9,4.0
+47,Lenze,2,0,0,0,2,6.18
+48,MAQ Software,1,0,0,0,1,6.0
+49,Microsoft,4,0,2,0,6,39.0
+50,Mindbody India,3,0,1,0,4,7.75
+51,Mindstix,2,0,2,0,4,8.0
+52,Mindtree,10,10,5,0,25,4.0
+53,Miniorange,4,3,1,0,8,12.0
+54,mTatva,2,0,1,0,3,18.0
+55,Mu Sigma,1,0,0,0,1,7.0
+56,Nasdaq,3,0,0,0,3,13.44
+57,Netapp,1,0,0,0,1,20.0
+58,NPCI,3,0,0,0,3,6.2
+59,NTT Data,0,0,0,0,0,5.0
+60,Oracle Financial Serv S/w,7,6,6,0,19,6.41
+61,Osmosys,2,1,1,0,4,5.0
+62,Persistent Systems - Lev 2,2,0,1,0,3,6.51
+63,Persistent Systems - Lev 3,6,1,3,0,10,4.51
+64,Persistent Systems Lev 1,1,0,0,0,1,8.51
+65,Pubmatic,0,0,1,0,1,9.52
+66,Pubmatic Lev 2,2,0,0,0,2,6.91
+67,Quantiphi,6,3,5,1,15,8.5
+68,Raja Software Labs,2,0,1,0,3,5.0
+69,Renata Precision,0,0,0,4,4,4.0
+70,Sahaj Software,1,0,1,0,2,9.39
+71,Schlumberger,1,0,0,0,1,8.8
+72,Seclore,1,0,0,0,1,7.2
+73,Solytics Partners,4,0,0,0,4,9.05
+74,Talentio,0,1,0,0,1,3.0
+75,Tata Technologies,0,0,0,1,1,4.0
+76,TCS Digital,6,2,0,0,8,7.0
+77,TCS Ninja,9,8,3,7,27,3.4
+78,Technip FMC $,0,0,0,1,1,6.0
+79,TheMathCompany,0,0,0,1,1,4.5
+80,Tracelink,5,0,0,0,5,9.57
+81,Ubisoft,2,1,1,0,4,7.0
+82,UBS,4,0,2,0,6,10.5
+83,Veritas,1,0,0,0,1,10.75
+84,Vmware,0,0,0,0,0,10.0
+85,Vodafone,1,0,0,0,1,4.25
+86,Xpanxion,3,2,2,0,7,7.0
+87,ZS Associates,7,3,4,3,17,8.93

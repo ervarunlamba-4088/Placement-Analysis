@@ -1,0 +1,99 @@
+           FIRMS WHICH CONDUCTED CAMPUS RECRUITMENT: BE 2020-21 BATCH
+
+
+Sr No            Name of Firm        CTC               No of Students Placed
+                                  (Rs in LPA)   Comp    E&TC        IT      Mech   Total
+   1    Accenture                   4.50         5        6        2        4       17
+   2    Accolite                    10.00        1        3        1        0       5
+   3    Accops                       9.00        1        0        0        0       1
+   4    Amazon                      28.00        2        0        0        0       2
+   5    Amdocs                       4.00        0        0        0        0       0
+   6    Apisero                      5.10        0        0        2        0       2
+   7    Avalara Technologies        22.00        3        0        1        0       4
+   8    Betsol                       4.50        1        0        0        0       1
+   9    BNY Mellon                  14.15        2        1        0        0       3
+   10   BNY Mellon (2)              17.34        1        0        0        0       1
+   11   Byju's                      5.00         0        1        0        1       2
+   12   Capgemini Lev 1              6.80        1        0        1        0       2
+   13   Capgemini Lev 2              3.80        11       11       5        14      41
+   14   Chegg India (Part Time)      3.60        4        1        1        8       14
+   15   Coditas Solutions            3.60        0        1        0        0       1
+   16   Cognizant                    4.00        0        2        0        2       4
+   17   Commvault                   24.00        3        0        3        0       6
+   18   Continuum                    5.00        2        0        0        0       2
+   19   Credit Suisse               12.00        3        0        3        0       6
+   20   Crowdstrike                 12.66        0        0        0        0       0
+   21   Deloitte                     7.60        2        3        2        0       7
+   22   Deutsche Bank               19.60        7        2        1        0       10
+   23   Endurance                    4.00        0        0        0        0       0
+   24   eQ Technologic               8.50        2        0        2        0       4
+   25   FIGmd - Lev 1               12.00        2        0        0        0       2
+   26   FIGmd - Lev 2               10.00        1        0        1        0       2
+   27   FIGmd - Lev 3                8.00        8        0        0        0       8
+   28   Focus Academy (FACE)         7.00        1        1        0        2       4
+   29   Godrej                       5.50        0        0        0        0       2
+   30   GOMO Group                   4.00        0        0        0        2       2
+   31   Google                      20.45        0        0        1        0       1
+   32   GRAB                        15.00        1        0        0        0       1
+   33   Hashmap                     4.50         2        0        0        0       2
+Sr No             Name of Firm          CTC               No of Students Placed
+                                     (Rs in LPA)   Comp    E&TC        IT      Mech   Total
+   34   HCL                             3.50        0        1        0        0       1
+   35   Helpshift                       8.00        1        0        1        0       2
+   36   Hitachi                         6.50        1        0        0        0       1
+   37   HSBC                            7.00        3        3        1        0       7
+   38   Icertis                         8.00        3        0        3        0       6
+   39   Infosys                         3.60        1        2        1        3       7
+   40   Intellipaat S/w Solns           5.54        0        1*       0        0       1*
+   41   Intelliswift                    4.50        0        0        0        0       0
+   42   Kaar Technologies               6.50        0        0        0        0       0
+   43   L&T Infotech (Lev 1)            5.00        2        3        2        0       7
+   44   L&T Infotech (Lev 3)           10.00        0        0        2        0       2
+   45   L&T Infotech Lev 2              6.50        1        0        1        0       2
+   46   L&T Technology Services         4.00        3        5        1        0       9
+   47   Lenze                           6.18        2        0        0        0       2
+   48   MAQ Software                    6.00        1        0        0        0       1
+   49   Microsoft                      39.00        4        0        2        0       6
+   50   Mindbody India                  7.75        3        0        1        0       4
+   51   Mindstix                        8.00        2        0        2        0       4
+   52   Mindtree                        4.00        10       10       5        0       25
+   53   Miniorange                     12.00        4        3        1        0       8
+   54   mTatva                         18.00        2        0        1        0       3
+   55   Mu Sigma                        7.00        1        0        0        0       1
+   56   Nasdaq                         13.44        3        0        0        0       3
+   57   Netapp                         20.00        1        0        0        0       1
+   58   NPCI                            6.20        3        0        0        0       3
+   59   NTT Data                        5.00        0        0        0        0       0
+   60   Oracle Financial Serv S/w       6.41        7        6        6        0       19
+   61   Osmosys                         5.00        2        1        1         0      4
+
+   62   Persistent Systems - Lev 2      6.51        2        0        1        0       3
+   63   Persistent Systems - Lev 3      4.51        6        1        3        0       10
+   64   Persistent Systems Lev 1        8.51        1        0        0        0       1
+   65   Pubmatic                        9.52        0        0        1        0       1
+   66   Pubmatic Lev 2                  6.91        2        0        0         0      2
+
+   67   Quantiphi                       8.50        6        3        5        1       15
+Sr No         Name of Firm      CTC               No of Students Placed
+                             (Rs in LPA)   Comp    E&TC        IT      Mech   Total
+   68   Raja Software Labs      5.00        2        0        1        0       3
+   69   Renata Precision        4.00        0        0        0        4       4
+   70   Sahaj Software          9.39        1        0        1        0       2
+   71   Schlumberger            8.80        1        0        0        0       1
+   72   Seclore                 7.20        1        0        0        0       1
+   73   Solytics Partners       9.05        4        0        0        0       4
+   74   Talentio                3.00        0        1        0        0       1
+   75   Tata Technologies       4.00        0        0        0        1       1
+   76   TCS Digital             7.00        6        2        0        0       8
+   77   TCS Ninja               3.40        9        8        3        7       27
+   78   Technip FMC $           6.00        0        0        0        1       1
+   79   TheMathCompany          4.50        0        0        0        1       1
+   80   Tracelink               9.57        5        0        0        0       5
+   81   Ubisoft                 7.00        2        1        1        0       4
+   82   UBS                    10.50        4        0        2        0       6
+   83   Veritas                10.75        1        0        0        0       1
+   84   Vmware                 10.00        0        0        0        0       0
+   85   Vodafone                4.25        1        0        0        0       1
+   86   Xpanxion                7.00        3        2        2        0       7
+   87   ZS Associates           8.93        7        3        4        3       17
+

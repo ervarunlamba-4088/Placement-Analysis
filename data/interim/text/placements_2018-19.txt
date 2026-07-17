@@ -1,0 +1,165 @@
+                                  PLACEMENT DETAILS
+
+PLACEMENTS: B.E 2018-19
+
+ Sr No       Name of Company          CTC (Rs in          No of Students Placed
+                                        LPA)       Comp   E&TC      IT      Mech   Total
+         3DPLM (Dassault
+   1                                     5.50       1       0       1        0      2
+         Systemes)
+   2     Accops Systems (P) Ltd          8.00       3       0       0        0      3
+
+   3     Alfa Laval                      3.00       0       0       0        3      3
+
+   4     Amadeus                         8.35       1       0       0        0      1
+
+   5     Amazon                         28.00       3       0       3        0      6
+
+   6     Amdocs                          3.85       0       1       0        0      1
+
+   7     Aspiring Minds R&DE            11.00       1       0       0        0      1
+
+   8     Atos India                      3.10       0       5       1        0      6
+
+   9     Barclays                        8.00       10      0       11       0      21
+
+  10     Blue Bricks                     6.91       1       0       1        0      2
+
+  11     Capgemini                       3.80       0      14       2        3      19
+
+  12     Coffee Day                      3.40       0       0       1        2      3
+
+  13     Continental                     5.00       0       6       0        0      6
+
+  14     Deloitte                        6.20       2      10       7        4      23
+
+  15     Deloitte India                  6.20       0       5       0        0      5
+
+  16     Deltax                          5.00       0       0       0        0      0
+
+  17     Eleation                        2.40       0       0       0        0      0
+
+  18     FIGmd (Level 1)                11.00       1       0       1        0      2
+
+         FIGmd (Level 2)                 7.00       3       0       1        0      4
+
+         FIGmd (Level 3)                 5.50       2       1       3        0      6
+
+  19     FL Smidth                       4.50       0       0       0        2      2
+
+  20     Forbes Marshall                 6.00       0       0       0        2      2
+
+  21     Godrej                          5.50       0       0       0        3      3
+
+  22     Hashmap (Premium)               7.00       0       0       2        0      2
+
+         Hashmap (Standard)              5.00       2       0       2        0      4
+Sr No       Name of Company         CTC (Rs in          No of Students Placed
+                                      LPA)       Comp   E&TC      IT      Mech   Total
+        Himachal Futuristic
+ 23                                    6.00       0       2       0        0      2
+        Communication Ltd
+ 24     HSBC (Premium)                12.00       4       0       1        0      5
+
+        HSBC (Standard)                7.00       0       2       3        0      5
+
+ 25     Ignite Solutions               3.30       0       0       0        0      0
+
+ 26     Infosys                        3.60       0       1       0        0      1
+
+ 27     ION Trading                   12.00       1       0       2        0      3
+
+ 28     Jaro Education                12.00       0       0       0        0      0
+
+ 29     KPIT                           5.50       1       1       1        0      3
+
+ 30     L&T Infotech                   4.18       0       0       0        1      1
+
+ 31     Mahindra                       6.20       0       0       0        1      1
+
+ 32     Medcords                       7.20       3       0       0        0      3
+
+ 33     Merkle Sokrati                 4.40       0       0       0        0      0
+
+ 34     Microsoft                     39.00       1       0       0        0      1
+
+ 35     MiniOrange                     6.50       0       0       3        0      3
+
+ 36     Mtatva                        20.00       2       0       0        0      2
+
+ 37     Mu Sigma                       7.00       0       0       0        1      1
+
+ 38     MyGate                         4.00       0       0       0        0      0
+
+ 39     Nineleaps                      4.50       0       1       0        0      1
+
+ 40     Oracle CGBU                    9.00       7       1       7        0      15
+
+ 41     Oracle Financial Serv S/W      6.40       3       7       5        0      15
+
+ 42     Oracle GBU                     9.00       2       0       1        0      3
+        Persistent Systems
+ 43                                    4.41       4       0       4        0      8
+        (Navyuva)
+        Persistent Systems
+                                       6.41       2       0       0        0      2
+        (Viveka)
+ 44     Praj Industries                3.75       0       0       0        1      1
+
+ 45     Quantiphi (Premium)            7.50       7       1       2        0      10
+
+        Quantiphi (Standard)           6.50       3       2       2        1      8
+
+ 46     Renishaw                       5.00       0       0       0        1      1
+
+ 47     Robert Bosch Engg              5.00       0      17       1        0      18
+Sr No       Name of Company         CTC (Rs in          No of Students Placed
+                                      LPA)       Comp   E&TC      IT      Mech   Total
+ 48     Saint Gobain                   5.26       0       0       0        0      0
+
+ 49     Samsung R&D                    7.50       2       0       0        0      2
+
+ 50     Sci-com Engineering            2.70       0       1       0        0      1
+
+ 51     Screen Magic                   4.00       0       2       0        0      2
+
+ 52     Sids Farms                     3.10       0       0       0        0      0
+
+ 53     Societe Generale              17.51       1       0       0        0      1
+
+ 54     Tata Technologies              4.00       0       2       0        3      5
+
+ 55     Tavisca                        5.50       0       1       1        0      2
+
+ 56     TCS Digital                    7.00       8       2       2        0      12
+
+ 57     TCS Ninja                      3.37       7      31       8        5      51
+
+ 58     Technip FMC                    6.00       0       0       0        5      5
+
+ 59     Techracers                     5.15       0       0       3        0      3
+
+ 60     TIAA                           7.00       0       0       2        0      2
+
+ 61     Udchalo/ Upcurve Software     12.00       1       0       3        0      4
+
+ 62     Value Labs                     5.30       0       2       0        0      2
+
+ 63     Varroc                         4.00       0       0       0        2      2
+
+ 64     Visteon                        5.00       1       0       1        0      2
+
+ 65     Vodafone GBIS                  4.25       0       1       0        1      2
+
+ 66     Vodafone India Services        4.25       0       4       1        0      5
+
+ 67     Wabco                          5.50       0       0       0        1      1
+
+ 68     Winjit Technologies            7.00       0       0       2        0      2
+
+ 69     ZS Associates                  6.53       5       6       4        1      16
+        ZS Associates (Data
+ 70                                   12.18       2       0       0        0      2
+        Science)
+ 71     Zycus Infotech                 6.50       0       0       0        0      0
+

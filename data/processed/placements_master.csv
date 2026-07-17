@@ -1,0 +1,741 @@
+Year,Company,Comp,ETC,IT,Mech,Total_Placed,CTC_Lakh
+2018-19,3DPLM (Dassault Systemes),1,0,1,0,2,5.5
+2018-19,Accops Systems (P) Ltd,3,0,0,0,3,8.0
+2018-19,Alfa Laval,0,0,0,3,3,3.0
+2018-19,Amadeus,1,0,0,0,1,8.35
+2018-19,Amazon,3,0,3,0,6,28.0
+2018-19,Amdocs,0,1,0,0,1,3.85
+2018-19,Aspiring Minds R&DE,1,0,0,0,1,11.0
+2018-19,Atos India,0,5,1,0,6,3.1
+2018-19,Barclays,10,0,11,0,21,8.0
+2018-19,Blue Bricks,1,0,1,0,2,6.91
+2018-19,Capgemini,0,14,2,3,19,3.8
+2018-19,Coffee Day,0,0,1,2,3,3.4
+2018-19,Continental,0,6,0,0,6,5.0
+2018-19,Deloitte,2,10,7,4,23,6.2
+2018-19,Deloitte India,0,5,0,0,5,6.2
+2018-19,Deltax,0,0,0,0,0,5.0
+2018-19,Eleation,0,0,0,0,0,2.4
+2018-19,FIGmd (Level 1),1,0,1,0,2,11.0
+2018-19,FIGmd (Level 2),3,0,1,0,4,7.0
+2018-19,FIGmd (Level 3),2,1,3,0,6,5.5
+2018-19,FL Smidth,0,0,0,2,2,4.5
+2018-19,Forbes Marshall,0,0,0,2,2,6.0
+2018-19,Godrej,0,0,0,3,3,5.5
+2018-19,Hashmap (Premium),0,0,2,0,2,7.0
+2018-19,Hashmap (Standard),2,0,2,0,4,5.0
+2018-19,Himachal Futuristic Communication Ltd,0,2,0,0,2,6.0
+2018-19,HSBC (Premium),4,0,1,0,5,12.0
+2018-19,HSBC (Standard),0,2,3,0,5,7.0
+2018-19,Ignite Solutions,0,0,0,0,0,3.3
+2018-19,Infosys,0,1,0,0,1,3.6
+2018-19,ION Trading,1,0,2,0,3,12.0
+2018-19,Jaro Education,0,0,0,0,0,12.0
+2018-19,KPIT,1,1,1,0,3,5.5
+2018-19,L&T Infotech,0,0,0,1,1,4.18
+2018-19,Mahindra,0,0,0,1,1,6.2
+2018-19,Medcords,3,0,0,0,3,7.2
+2018-19,Merkle Sokrati,0,0,0,0,0,4.4
+2018-19,Microsoft,1,0,0,0,1,39.0
+2018-19,MiniOrange,0,0,3,0,3,6.5
+2018-19,Mtatva,2,0,0,0,2,20.0
+2018-19,Mu Sigma,0,0,0,1,1,7.0
+2018-19,MyGate,0,0,0,0,0,4.0
+2018-19,Nineleaps,0,1,0,0,1,4.5
+2018-19,Oracle CGBU,7,1,7,0,15,9.0
+2018-19,Oracle Financial Serv S/W,3,7,5,0,15,6.4
+2018-19,Oracle GBU,2,0,1,0,3,9.0
+2018-19,Persistent Systems (Navyuva),4,0,4,0,8,4.41
+2018-19,Persistent Systems (Viveka),2,0,0,0,2,6.41
+2018-19,Praj Industries,0,0,0,1,1,3.75
+2018-19,Quantiphi (Premium),7,1,2,0,10,7.5
+2018-19,Quantiphi (Standard),3,2,2,1,8,6.5
+2018-19,Renishaw,0,0,0,1,1,5.0
+2018-19,Robert Bosch Engg,0,17,1,0,18,5.0
+2018-19,Saint Gobain,0,0,0,0,0,5.26
+2018-19,Samsung R&D,2,0,0,0,2,7.5
+2018-19,Sci-com Engineering,0,1,0,0,1,2.7
+2018-19,Screen Magic,0,2,0,0,2,4.0
+2018-19,Sids Farms,0,0,0,0,0,3.1
+2018-19,Societe Generale,1,0,0,0,1,17.51
+2018-19,Tata Technologies,0,2,0,3,5,4.0
+2018-19,Tavisca,0,1,1,0,2,5.5
+2018-19,TCS Digital,8,2,2,0,12,7.0
+2018-19,TCS Ninja,7,31,8,5,51,3.37
+2018-19,Technip FMC,0,0,0,5,5,6.0
+2018-19,Techracers,0,0,3,0,3,5.15
+2018-19,TIAA,0,0,2,0,2,7.0
+2018-19,Udchalo/ Upcurve Software,1,0,3,0,4,12.0
+2018-19,Value Labs,0,2,0,0,2,5.3
+2018-19,Varroc,0,0,0,2,2,4.0
+2018-19,Visteon,1,0,1,0,2,5.0
+2018-19,Vodafone GBIS,0,1,0,1,2,4.25
+2018-19,Vodafone India Services,0,4,1,0,5,4.25
+2018-19,Wabco,0,0,0,1,1,5.5
+2018-19,Winjit Technologies,0,0,2,0,2,7.0
+2018-19,ZS Associates,5,6,4,1,16,6.53
+2018-19,ZS Associates (Data Science),2,0,0,0,2,12.18
+2018-19,Zycus Infotech,0,0,0,0,0,6.5
+2019-20,Accenture ASE,12,27,4,6,49,4.5
+2019-20,Accenture FSE,4,0,2,0,6,6.5
+2019-20,Accops,2,0,0,0,2,8.0
+2019-20,Aditya Birla,4,1,1,0,6,13.0
+2019-20,Alfa Laval,0,0,0,3,3,3.0
+2019-20,Amazon,2,0,3,0,5,28.0
+2019-20,Amdocs,2,5,0,0,7,4.0
+2019-20,Avalara Technologies - Lev 1,1,0,0,0,1,15.0
+2019-20,Avalara Technologies - Lev 2,1,0,0,0,1,10.0
+2019-20,Barclays,7,0,2,0,9,8.0
+2019-20,Blue Bricks,0,0,2,0,2,8.15
+2019-20,BMTG Advisors India,0,0,0,1,1,6.0
+2019-20,Browser Stack,1,0,0,0,1,16.0
+2019-20,Byju's,0,0,0,1,1,10.0
+2019-20,Capgemini-Lev 1,6,18,3,13,39,3.8
+2019-20,Capgemini-Lev 2,0,0,1,0,1,6.8
+2019-20,CLSA,2,0,2,0,4,8.0
+2019-20,Coffee Day,0,0,0,4,4,3.4
+2019-20,Credit Suisse,4,0,6,0,10,11.0
+2019-20,CRG Solutions,0,2,0,0,2,3.8
+2019-20,Daikin India,0,0,0,1,1,4.5
+2019-20,Deloitte USI,4,2,4,0,10,7.6
+2019-20,Deloitte India,0,5,1,0,6,6.2
+2019-20,eGain Communications,0,0,0,0,0,4.0
+2019-20,EXFO,0,1,0,0,1,3.5
+2019-20,FACE,0,0,0,4,4,2.9
+2019-20,FIGmd India - Lev 1,1,0,3,0,4,12.0
+2019-20,FIGmd India - Lev 2,0,1,0,0,1,10.0
+2019-20,FIGmd India - Lev 3,8,1,1,0,10,8.0
+2019-20,Forbes Marshall,0,1,0,1,2,6.0
+2019-20,Fractal Analytics,2,2,2,1,7,10.5
+2019-20,Garrett Motion,0,0,0,1,1,5.5
+2019-20,Godrej,0,0,0,2,2,5.5
+2019-20,Goldman Sachs,0,0,1,0,1,23.0
+2019-20,Hewlett PackardEnterprise,0,1,0,0,1,5.5
+2019-20,HSBC,7,3,1,0,11,7.0
+2019-20,Icertis,2,0,3,0,5,8.0
+2019-20,Ignite solutions,0,0,0,0,0,4.0
+2019-20,ION Trading,2,0,0,0,2,12.0
+2019-20,Josh Software,4,0,0,0,4,7.4
+2019-20,Khodiyar Group,0,0,0,0,1,4.0
+2019-20,KPIT Technologies,2,4,0,0,6,5.5
+2019-20,L&T Infotech-Lev 1,3,21,3,8,35,5.0
+2019-20,L&T Infotech-Lev 2,1,3,2,0,6,6.5
+2019-20,Lead School,2,0,0,0,2,10.0
+2019-20,Merkle Sokrati,0,0,0,0,0,4.38
+2019-20,Microsoft,1,0,0,0,1,39.0
+2019-20,Mindstix,1,1,0,0,2,4.0
+2019-20,Mu Sigma,4,0,3,0,7,7.0
+2019-20,Onix Capital,0,1,0,1,2,3.0
+2019-20,Oracle Fin Services S/w,5,7,5,0,17,6.4
+2019-20,Osmosys,0,2,2,0,4,4.2
+2019-20,Persistent Systems - Lev 1,3,0,1,0,4,6.41
+2019-20,Persistent Systems - Lev 2,18,0,6,0,25,4.41
+2019-20,Philips,0,1,0,2,3,10.0
+2019-20,Praj Industries,0,0,0,1,1,4.0
+2019-20,Quantiphi (ML),2,0,0,0,2,9.5
+2019-20,Quantiphi (Other roles),4,0,1,0,5,8.5
+2019-20,Raja Software Labs,0,0,0,0,0,5.0
+2019-20,Sahaj Software,2,0,0,0,2,9.4
+2019-20,Saint Gobain,0,0,0,2,2,6.3
+2019-20,Schlumberger- Lev 1,7,4,2,0,13,8.8
+2019-20,Schlumberger - Lev 2,0,2,0,0,2,6.11
+2019-20,Seclore,0,1,0,0,1,7.2
+2019-20,TCS Digital,6,3,2,0,11,7.0
+2019-20,TCS Ninja,8,26,2,5,41,3.4
+2019-20,Technip FMC,0,0,0,6,6,6.0
+2019-20,Techracers,1,0,0,0,1,5.15
+2019-20,Teradata,0,0,1,0,1,8.94
+2019-20,TIAA,10,0,3,0,13,7.0
+2019-20,UBS,2,1,2,0,5,10.5
+2019-20,Udchalo,1,0,1,0,2,10.7
+2019-20,Value Labs,0,1,0,0,1,4.5
+2019-20,VMware,2,0,1,0,3,10.0
+2019-20,Vodafone Shared Serv,2,10,1,0,13,4.25
+2019-20,Winjit Technologies,1,0,0,0,1,6.63
+2019-20,Xpanxion International,1,0,1,0,2,7.0
+2019-20,ZS Associates,5,3,2,0,10,8.93
+2020-21,Accenture,5,6,2,4,17,4.5
+2020-21,Accolite,1,3,1,0,5,10.0
+2020-21,Accops,1,0,0,0,1,9.0
+2020-21,Amazon,2,0,0,0,2,28.0
+2020-21,Amdocs,0,0,0,0,0,4.0
+2020-21,Apisero,0,0,2,0,2,5.1
+2020-21,Avalara Technologies,3,0,1,0,4,22.0
+2020-21,Betsol,1,0,0,0,1,4.5
+2020-21,BNY Mellon,2,1,0,0,3,14.15
+2020-21,BNY Mellon (2),1,0,0,0,1,17.34
+2020-21,Byju's,0,1,0,1,2,5.0
+2020-21,Capgemini Lev 1,1,0,1,0,2,6.8
+2020-21,Capgemini Lev 2,11,11,5,14,41,3.8
+2020-21,Chegg India (Part Time),4,1,1,8,14,3.6
+2020-21,Coditas Solutions,0,1,0,0,1,3.6
+2020-21,Cognizant,0,2,0,2,4,4.0
+2020-21,Commvault,3,0,3,0,6,24.0
+2020-21,Continuum,2,0,0,0,2,5.0
+2020-21,Credit Suisse,3,0,3,0,6,12.0
+2020-21,Crowdstrike,0,0,0,0,0,12.66
+2020-21,Deloitte,2,3,2,0,7,7.6
+2020-21,Deutsche Bank,7,2,1,0,10,19.6
+2020-21,Endurance,0,0,0,0,0,4.0
+2020-21,eQ Technologic,2,0,2,0,4,8.5
+2020-21,FIGmd - Lev 1,2,0,0,0,2,12.0
+2020-21,FIGmd - Lev 2,1,0,1,0,2,10.0
+2020-21,FIGmd - Lev 3,8,0,0,0,8,8.0
+2020-21,Focus Academy (FACE),1,1,0,2,4,7.0
+2020-21,Godrej,0,0,0,0,2,5.5
+2020-21,GOMO Group,0,0,0,2,2,4.0
+2020-21,Google,0,0,1,0,1,20.45
+2020-21,GRAB,1,0,0,0,1,15.0
+2020-21,Hashmap,2,0,0,0,2,4.5
+2020-21,HCL,0,1,0,0,1,3.5
+2020-21,Helpshift,1,0,1,0,2,8.0
+2020-21,Hitachi,1,0,0,0,1,6.5
+2020-21,HSBC,3,3,1,0,7,7.0
+2020-21,Icertis,3,0,3,0,6,8.0
+2020-21,Infosys,1,2,1,3,7,3.6
+2020-21,Intellipaat S/w Solns,0,1,0,0,1,5.54
+2020-21,Intelliswift,0,0,0,0,0,4.5
+2020-21,Kaar Technologies,0,0,0,0,0,6.5
+2020-21,L&T Infotech (Lev 1),2,3,2,0,7,5.0
+2020-21,L&T Infotech (Lev 3),0,0,2,0,2,10.0
+2020-21,L&T Infotech Lev 2,1,0,1,0,2,6.5
+2020-21,L&T Technology Services,3,5,1,0,9,4.0
+2020-21,Lenze,2,0,0,0,2,6.18
+2020-21,MAQ Software,1,0,0,0,1,6.0
+2020-21,Microsoft,4,0,2,0,6,39.0
+2020-21,Mindbody India,3,0,1,0,4,7.75
+2020-21,Mindstix,2,0,2,0,4,8.0
+2020-21,Mindtree,10,10,5,0,25,4.0
+2020-21,Miniorange,4,3,1,0,8,12.0
+2020-21,mTatva,2,0,1,0,3,18.0
+2020-21,Mu Sigma,1,0,0,0,1,7.0
+2020-21,Nasdaq,3,0,0,0,3,13.44
+2020-21,Netapp,1,0,0,0,1,20.0
+2020-21,NPCI,3,0,0,0,3,6.2
+2020-21,NTT Data,0,0,0,0,0,5.0
+2020-21,Oracle Financial Serv S/w,7,6,6,0,19,6.41
+2020-21,Osmosys,2,1,1,0,4,5.0
+2020-21,Persistent Systems - Lev 2,2,0,1,0,3,6.51
+2020-21,Persistent Systems - Lev 3,6,1,3,0,10,4.51
+2020-21,Persistent Systems Lev 1,1,0,0,0,1,8.51
+2020-21,Pubmatic,0,0,1,0,1,9.52
+2020-21,Pubmatic Lev 2,2,0,0,0,2,6.91
+2020-21,Quantiphi,6,3,5,1,15,8.5
+2020-21,Raja Software Labs,2,0,1,0,3,5.0
+2020-21,Renata Precision,0,0,0,4,4,4.0
+2020-21,Sahaj Software,1,0,1,0,2,9.39
+2020-21,Schlumberger,1,0,0,0,1,8.8
+2020-21,Seclore,1,0,0,0,1,7.2
+2020-21,Solytics Partners,4,0,0,0,4,9.05
+2020-21,Talentio,0,1,0,0,1,3.0
+2020-21,Tata Technologies,0,0,0,1,1,4.0
+2020-21,TCS Digital,6,2,0,0,8,7.0
+2020-21,TCS Ninja,9,8,3,7,27,3.4
+2020-21,Technip FMC $,0,0,0,1,1,6.0
+2020-21,TheMathCompany,0,0,0,1,1,4.5
+2020-21,Tracelink,5,0,0,0,5,9.57
+2020-21,Ubisoft,2,1,1,0,4,7.0
+2020-21,UBS,4,0,2,0,6,10.5
+2020-21,Veritas,1,0,0,0,1,10.75
+2020-21,Vmware,0,0,0,0,0,10.0
+2020-21,Vodafone,1,0,0,0,1,4.25
+2020-21,Xpanxion,3,2,2,0,7,7.0
+2020-21,ZS Associates,7,3,4,3,17,8.93
+2021-22,Amazon (Dublin),1,0,0,0,1,112.14
+2021-22,Uber,2,0,0,0,2,60.0
+2021-22,Microsoft,6,2,4,0,12,45.03
+2021-22,Amazon,5,2,1,0,8,44.15
+2021-22,Cohesity,1,0,0,0,1,39.28
+2021-22,Voltron Data,1,0,0,0,1,39.0
+2021-22,Codenation,0,0,0,0,0,36.5
+2021-22,Gojek,1,0,0,0,1,32.65
+2021-22,Bharat Pe,1,0,0,0,1,32.0
+2021-22,Meesho,1,0,0,0,1,30.6
+2021-22,Commvault,1,1,0,0,2,30.5
+2021-22,Amica Financial Technologies,1,0,0,0,1,29.0
+2021-22,FinIQ Lev 1,1,0,0,0,1,23.0
+2021-22,GroupOn,1,0,0,0,1,23.0
+2021-22,Google,2,0,0,0,2,22.4
+2021-22,Avalara,0,0,1,0,1,22.0
+2021-22,IndMoney,1,0,0,0,1,21.0
+2021-22,Bikayi,0,0,1,0,1,20.0
+2021-22,Goldman Sachs,3,0,2,0,5,20.0
+2021-22,Zomato,0,0,1,0,1,20.0
+2021-22,Deutsche India,10,1,1,0,12,19.6
+2021-22,Lowes India,0,1,2,0,3,19.34
+2021-22,Solytics Partners,1,1,2,0,4,19.05
+2021-22,Pubmatic,5,0,0,0,5,17.63
+2021-22,BNY Mellon,4,0,2,0,6,17.34
+2021-22,Paytm,23,0,12,0,35,16.0
+2021-22,Turtlemint,3,2,2,0,7,16.0
+2021-22,FinIQ Lev 2,1,0,1,0,2,15.0
+2021-22,Credit Suisse,3,0,6,0,9,13.59
+2021-22,Target Tech,2,0,0,0,2,13.3
+2021-22,Tavisca,14,0,4,0,18,13.0
+2021-22,ZS Associates,10,6,5,4,25,12.85
+2021-22,Miniorange,1,6,0,3,10,12.0
+2021-22,eQ Technologic Lev 1,1,0,2,0,3,11.76
+2021-22,Veritas,2,0,0,0,2,11.75
+2021-22,Accolite,3,3,1,0,7,11.0
+2021-22,Payreference,2,0,0,0,2,11.0
+2021-22,Sahaj Software,3,0,0,0,3,10.52
+2021-22,eQ Technologic Lev 2,1,2,0,0,3,10.22
+2021-22,Teradata,0,0,0,0,0,10.11
+2021-22,Connectwise,1,0,2,0,3,10.0
+2021-22,FIGmd Lev 1,1,0,1,0,2,10.0
+2021-22,Optum,0,1,2,0,3,10.0
+2021-22,Publicis Sapient,1,1,1,0,3,10.0
+2021-22,Q Blocks Technologies,1,0,0,0,1,10.0
+2021-22,UBS,3,0,0,0,3,10.0
+2021-22,Infosys Lev 1,1,0,1,0,2,9.5
+2021-22,HSBC,1,0,2,0,3,9.0
+2021-22,Schlumberger,0,0,1,0,1,8.8
+2021-22,Intellipaat,0,0,0,1,1,8.65
+2021-22,Quantiphi,9,7,5,3,24,8.5
+2021-22,Ugam Solutions,0,2,1,7,10,8.5
+2021-22,Oracle Fin Serv S/w,2,6,0,2,10,8.23
+2021-22,Mindbody,2,0,2,0,4,8.04
+2021-22,FIGmd Lev 2,5,2,1,0,8,8.0
+2021-22,L&T Infotech Lev 3,4,0,0,0,4,8.0
+2021-22,Mindstix,2,0,0,0,2,8.0
+2021-22,Principal Global,0,0,0,2,2,8.0
+2021-22,Tally Solutions,0,1,0,0,1,8.0
+2021-22,Deloitte,5,8,6,6,25,7.6
+2021-22,Persistent Lev 1,4,3,1,0,8,7.5
+2021-22,Ubisoft,0,0,0,0,0,7.5
+2021-22,Interleap,1,0,0,0,1,7.2
+2021-22,Accops,2,3,1,3,9,7.0
+2021-22,Blueconch,0,0,0,0,0,7.0
+2021-22,Presidio,0,0,0,0,0,7.0
+2021-22,TCS Digital,2,2,2,1,6,7.0
+2021-22,Jaro Education,0,1,0,0,1,6.6
+2021-22,Accenture Adv ASE,0,2,0,0,2,6.5
+2021-22,Citius Tech,0,0,1,0,1,6.5
+2021-22,Clarivate,0,1,0,0,1,6.5
+2021-22,Hitachi,1,0,0,0,1,6.5
+2021-22,L&T Infotech Lev 2,0,1,0,2,3,6.5
+2021-22,Infosys Lev 2,2,2,0,0,4,6.25
+2021-22,BYJU's,0,0,0,3,3,6.0
+2021-22,Deltax,0,0,0,0,0,6.0
+2021-22,Ganitinc,0,0,0,2,2,6.0
+2021-22,HFCL,0,2,0,0,2,6.0
+2021-22,Tata Electronics,0,0,0,1,1,6.0
+2021-22,Technip FMC,0,0,0,2,2,6.0
+2021-22,Godrej,0,0,0,1,1,5.5
+2021-22,Yardi Software,1,0,0,0,1,5.5
+2021-22,Schaeffler,0,0,0,1,1,5.25
+2021-22,CC Tech,0,0,0,1,1,5.0
+2021-22,L&T Infotech Lev 1,0,0,0,2,2,5.0
+2021-22,Renishaw,0,0,0,1,1,5.0
+2021-22,Rudder Analytics,0,0,0,1,1,4.8
+2021-22,Persistent Lev 2,17,9,7,0,33,4.71
+2021-22,Accenture ASE,1,2,0,6,9,4.5
+2021-22,Blue Flame,1,1,0,0,2,4.5
+2021-22,RIA Advisory,0,1,1,0,2,4.5
+2021-22,The Math Company PPT,0,0,0,3,3,4.5
+2021-22,HCL,1,0,0,0,1,4.25
+2021-22,Cognizant GenC,0,1,1,8,10,4.0
+2021-22,GOMO Group,0,0,0,0,0,4.0
+2021-22,Mindtree,1,0,0,1,2,4.0
+2021-22,Torrent Gas,0,0,0,1,1,4.0
+2021-22,Capgemini,0,0,0,3,3,3.8
+2021-22,Lentra,0,0,1,0,1,3.8
+2021-22,Infosys Lev 3,1,0,1,0,2,3.6
+2021-22,KPIT Technologies,0,0,0,1,1,3.6
+2021-22,Tata Elxsi,0,0,1,0,1,3.5
+2021-22,TCS Ninja,3,3,0,5,12,3.4
+2022-23,Dreamplug (CRED),2,0,2,0,4,52.0
+2022-23,Google,2,0,1,0,3,49.0
+2022-23,Microsoft,6,0,2,0,8,48.0
+2022-23,Trilogy,0,0,0,0,0,36.5
+2022-23,Druva Data Solutions,3,0,1,0,4,27.0
+2022-23,Cisco,1,0,0,0,1,24.74
+2022-23,Goldman Sachs,0,2,1,0,3,24.0
+2022-23,Rapido Bike,1,0,0,0,1,23.0
+2022-23,BNY Mellon,8,2,4,0,14,21.64
+2022-23,Fanatics,2,0,0,0,2,20.0
+2022-23,Deutsche India,6,6,3,0,15,19.63
+2022-23,Lowes India,0,0,2,0,2,18.37
+2022-23,Atomberg,0,3,0,0,3,18.0
+2022-23,American Express,2,0,1,0,3,17.78
+2022-23,Atlassian,0,0,0,0,0,16.83
+2022-23,Ittiam Systems,2,1,0,0,3,16.0
+2022-23,Veritas,3,0,0,0,3,15.97
+2022-23,FinIQ,2,0,1,0,3,15.0
+2022-23,Turtlemint,1,1,1,0,3,15.0
+2022-23,Source One,1,0,0,0,1,14.0
+2022-23,ZS Associates,18,11,9,25,63,13.66
+2022-23,Credit Suisse,6,0,4,0,10,13.59
+2022-23,Sahaj Software,0,1,0,0,1,13.04
+2022-23,UBS,9,1,2,0,12,12.5
+2022-23,Searce (SE),0,1,0,0,1,12.5
+2022-23,Trading Technologies,1,0,1,0,2,12.0
+2022-23,eQ Technologic,1,0,0,0,1,11.6
+2022-23,Barclays,2,1,0,0,3,11.5
+2022-23,Tally Solutions,3,0,2,0,5,11.33
+2022-23,Optum,0,1,0,0,1,11.2
+2022-23,Accolite,3,1,0,0,4,11.0
+2022-23,Searce (DE),0,1,0,0,1,11.0
+2022-23,Pieriandx,0,0,1,0,1,11.0
+2022-23,Kylas,0,0,0,0,0,10.68
+2022-23,RIA Advisory (Software Devp),2,0,1,0,3,10.5
+2022-23,Connectwise,1,0,0,0,1,10.0
+2022-23,Telstra,4,0,0,0,4,10.0
+2022-23,Schlumberger,2,0,0,0,2,9.58
+2022-23,Infosys,2,0,0,0,2,9.5
+2022-23,Varian,3,0,0,0,3,9.45
+2022-23,Beghou,0,0,0,0,0,9.12
+2022-23,HHA Exchange,5,1,1,0,7,9.0
+2022-23,Transunion,2,1,2,0,5,9.0
+2022-23,HSBC,1,0,0,0,1,9.0
+2022-23,Oracle Financial Services,1,6,7,7,21,8.88
+2022-23,Quantiphi,4,1,1,5,11,8.5
+2022-23,Varasi,2,0,0,0,2,8.44
+2022-23,Principal Global Services,2,0,3,0,5,8.0
+2022-23,RIA Advisory (Assoc Cons),0,1,0,0,1,8.0
+2022-23,Sterlite Technologies,0,0,0,3,3,8.0
+2022-23,Promobi,0,0,0,0,0,8.0
+2022-23,Nihilent,1,0,0,0,1,8.0
+2022-23,Helpshift,4,0,1,0,5,8.0
+2022-23,Fyndna,0,0,1,0,1,8.0
+2022-23,Lumiq,0,0,0,0,0,8.0
+2022-23,TVS Motors,0,0,0,0,0,8.0
+2022-23,Deloitte,4,1,1,3,9,7.6
+2022-23,Cotiviti,0,0,0,0,0,7.5
+2022-23,Inteliipaat,1,0,0,0,1,7.25
+2022-23,TCS Digital,3,1,0,3,7,7.0
+2022-23,Bosch Global Software Lev1,1,6,1,0,8,7.0
+2022-23,Sensata,0,3,0,0,3,7.0
+2022-23,Accops,3,2,2,2,9,7.0
+2022-23,Blueconch,1,2,0,0,3,7.0
+2022-23,Byju's,1,0,0,0,1,7.0
+2022-23,Technip FMC,0,0,0,2,2,6.91
+2022-23,Renishaw,0,0,0,0,0,6.5
+2022-23,Comviva,0,1,2,0,3,6.5
+2022-23,Planet Spark,0,0,0,0,0,6.5
+2022-23,Matter Motor Works,0,0,0,1,1,6.0
+2022-23,Loyalty Juggernaut,0,0,0,0,0,6.0
+2022-23,Capgemini,0,0,0,1,1,5.75
+2022-23,Renata,0,0,0,3,3,5.5
+2022-23,JSW,0,0,0,1,1,5.5
+2022-23,Godrej,0,0,0,0,0,5.5
+2022-23,Amdocs,0,0,1,0,1,5.3
+2022-23,Bosch Global Software Lev2,1,3,0,0,4,5.0
+2022-23,Persistent Systems,0,0,1,0,1,5.0
+2022-23,Trinamix,0,0,0,0,0,5.0
+2022-23,Cognizant GenC Elevate,0,0,1,1,2,4.25
+2022-23,L&T Infotech,1,1,0,0,2,4.0
+2022-23,Cognizant GenC,0,0,2,2,4,4.0
+2022-23,L&T Technology Services,2,1,0,1,4,4.0
+2022-23,Aviotron Aerospace,0,0,0,1,1,3.6
+2022-23,Tata Elxsi,0,0,0,0,0,3.5
+2022-23,TCS Ninja,2,3,2,6,13,3.4
+2022-23,L-Cube Innovative Solutions,1,0,0,1,2,3.0
+2022-23,Agrosonic Solutions,0,0,0,0,0,3.0
+2022-23,Paras Defence & Space Tech,0,0,0,1,1,3.0
+2022-23,Mercedes Benz Silver Star,0,0,0,1,1,3.0
+2023-24,Microsoft,5,1,1,0,7,51.0
+2023-24,Morgan Stanley,1,0,0,0,1,30.0
+2023-24,JTP,0,0,0,0,0,24.0
+2023-24,Google,1,0,1,0,2,23.73
+2023-24,BNY Mellon,0,0,1,0,1,21.64
+2023-24,Deutsche India,12,4,6,0,22,19.63
+2023-24,Oracle Dev,8,5,4,0,17,19.18
+2023-24,FPL Technologies,1,1,1,0,3,16.2
+2023-24,Veritas,0,0,1,0,1,15.78
+2023-24,MasterCard,6,3,3,0,12,13.4
+2023-24,Pubmatic,0,0,0,0,0,13.39
+2023-24,Sahaj Software,2,0,0,0,2,13.04
+2023-24,Forma,0,0,0,0,0,13.0
+2023-24,ZS Associates,15,18,11,3,47,12.66
+2023-24,UBS,5,1,0,0,6,12.5
+2023-24,Accops Lev 1,3,0,1,0,4,12.0
+2023-24,Aspect Ratio,5,1,0,0,6,12.0
+2023-24,rtcamp,0,1,1,0,2,12.0
+2023-24,Barclays,0,0,1,0,1,11.55
+2023-24,eQ Technologic QA,1,2,0,0,3,11.13
+2023-24,Accolite,1,1,1,0,3,11.0
+2023-24,Loreal,0,0,0,0,0,11.0
+2023-24,BNY Mellon (Mainframe Engr),1,3,1,0,5,10.64
+2023-24,HHA Exchange,2,3,2,0,7,10.5
+2023-24,Sarvatra Lev 1,1,0,0,0,1,10.0
+2023-24,SAS Research & Devpmt,2,0,0,0,2,10.0
+2023-24,Beghou Labs,0,0,0,2,2,9.5
+2023-24,Oracle Consulting,2,2,0,3,7,9.35
+2023-24,Verisk,3,0,1,0,4,9.2
+2023-24,Codewalla,0,1,0,0,1,9.0
+2023-24,HSBC,9,7,1,0,17,9.0
+2023-24,Sarvatra Lev 2,1,1,0,0,2,9.0
+2023-24,TCS Prime,0,2,0,0,2,9.0
+2023-24,Transunion,3,2,1,0,6,9.0
+2023-24,Varian,2,0,0,0,2,9.0
+2023-24,FIS Global,3,0,1,0,4,8.6
+2023-24,Alliance Bernstein,2,0,0,0,2,8.5
+2023-24,Helpshift,1,0,2,0,3,8.5
+2023-24,HP,0,1,0,0,1,8.5
+2023-24,Oceaneering,0,0,0,3,3,8.02
+2023-24,Fyle Technologies,0,0,1,0,1,8.0
+2023-24,Mckinleyrice,0,0,0,0,0,8.0
+2023-24,Principal Global Services,2,3,0,0,5,8.0
+2023-24,Sarvatra Lev 3,0,2,1,0,3,8.0
+2023-24,Techverito,1,0,0,0,1,8.0
+2023-24,TVS Motors,0,0,0,1,1,8.0
+2023-24,Varasi,0,1,0,0,1,8.0
+2023-24,Price Labs,0,0,0,0,0,7.5
+2023-24,Technip FMC,0,0,0,2,2,7.24
+2023-24,Bosch,0,4,0,0,4,7.0
+2023-24,Deltax,0,0,0,0,0,7.0
+2023-24,Equifax,1,5,1,0,7,7.0
+2023-24,Mindstix Lev 1,1,0,0,0,1,7.0
+2023-24,Sarvatra Lev 4,0,1,0,0,1,7.0
+2023-24,Sensata,0,2,0,0,2,7.0
+2023-24,TCS Digital,3,5,6,1,15,7.0
+2023-24,Byteridge,0,0,0,0,0,6.5
+2023-24,Planet Spark,0,1,0,0,1,6.5
+2023-24,Talentserve MT-Mktg- lev1,0,2,0,4,6,6.5
+2023-24,Tata Technologies,0,0,0,8,8,6.5
+2023-24,Cubastion,0,0,0,0,0,6.3
+2023-24,Brainstorm Force,0,0,0,0,0,6.0
+2023-24,Kirloskar,0,0,0,0,0,6.0
+2023-24,Larsen & Toubro,0,0,0,4,4,6.0
+2023-24,Mindstix Lev 2,0,1,0,0,1,6.0
+2023-24,Tarana Wireless,0,0,1,0,1,6.0
+2023-24,Jaro Eduaction,0,0,0,1,1,5.82
+2023-24,Avalara Technologies,0,0,0,0,0,5.75
+2023-24,Atlas Copco,0,0,0,0,0,5.5
+2023-24,Renata,0,0,0,2,2,5.5
+2023-24,Axtria,0,0,0,0,0,5.0
+2023-24,Persistent,0,1,0,0,1,5.0
+2023-24,Fioneer India,1,0,0,0,1,4.8
+2023-24,Godrej,0,1,0,4,5,4.8
+2023-24,Rudder Analytics,0,2,0,0,2,4.8
+2023-24,Bonfiglioli,0,1,0,2,3,4.5
+2023-24,KPIT,28,25,1,0,54,4.5
+2023-24,Matter Motor Works,0,0,0,1,1,4.5
+2023-24,Polymak Tools India Pvt Ltd,2,2,2,1,7,4.5
+2023-24,Eleation,0,0,0,0,0,4.2
+2023-24,Academor,3,1,1,0,5,4.0
+2023-24,Accops Lev 2,2,2,0,1,5,4.0
+2023-24,Avaali Solutions,1,6,0,0,7,4.0
+2023-24,Eumentis,0,0,0,0,0,4.0
+2023-24,Neova Solutions,0,0,0,0,0,4.0
+2023-24,People Link,0,1,2,0,3,4.0
+2023-24,Talentserve MT-HR- lev2,1,1,0,0,2,4.0
+2023-24,Tox Pressotechnik,0,4,0,1,5,4.0
+2023-24,Aviotron Aerospace,0,4,0,2,6,3.6
+2023-24,Café Coffee Day,0,0,0,1,1,3.5
+2023-24,Neeyamo,0,0,0,0,0,3.5
+2023-24,Neologic,0,0,0,1,1,3.5
+2023-24,Talentserve Full Stack Er- Lev3,2,0,3,0,5,3.5
+2023-24,True Elements,0,0,0,0,0,3.5
+2023-24,TCS Ninja,6,7,1,1,15,3.3
+2023-24,Helical,0,0,0,3,3,3.0
+2023-24,Trinity Touch,0,0,0,0,0,2.5
+2024-25,Google,0,0,1,0,1,59.35
+2024-25,Microsoft,0,1,0,1,2,51.0
+2024-25,Amazon,6,0,0,0,6,46.38
+2024-25,Flipkart,1,0,0,0,1,32.58
+2024-25,Keychain,1,0,0,0,1,32.0
+2024-25,Sharechat,0,0,1,0,1,25.0
+2024-25,Walmart,1,1,0,0,2,22.6
+2024-25,Groww,1,0,0,0,1,21.0
+2024-25,Juspay,1,0,0,0,1,21.0
+2024-25,Deutsche India,7,0,3,0,10,20.21
+2024-25,Fanatics,1,0,0,0,1,18.0
+2024-25,FPL Technologies,1,1,0,0,2,16.2
+2024-25,Tarana Wireles,0,2,0,0,2,16.0
+2024-25,Mindtickle,0,0,1,0,1,15.0
+2024-25,Espressif,0,2,0,0,2,14.6
+2024-25,eQ Technologic,0,0,0,0,0,13.88
+2024-25,ZS Associates,10,9,4,1,24,13.66
+2024-25,Mastercard,6,1,2,0,9,13.4
+2024-25,Pubmatic,0,0,0,0,0,13.39
+2024-25,Barclays,2,0,1,0,3,13.0
+2024-25,Forma,0,0,0,0,0,13.0
+2024-25,Tally Solutions,2,1,1,0,4,12.98
+2024-25,Fyle Technologies,0,1,0,0,1,12.86
+2024-25,UBS,3,0,2,0,5,12.5
+2024-25,Josh Technology (POD),0,0,0,0,0,12.3
+2024-25,Accops Lev 1,2,0,0,0,2,12.0
+2024-25,Aspect Ratio,0,2,0,0,2,12.0
+2024-25,MSD Pharmaceuticals,1,2,1,0,4,12.0
+2024-25,OpenGov,0,2,0,0,2,11.5
+2024-25,Thoughtworks,0,0,1,0,1,11.1
+2024-25,PrimaSpot,1,1,0,0,2,11.0
+2024-25,Connectwise,4,0,0,0,4,10.0
+2024-25,Dapplooker,1,0,0,0,1,10.0
+2024-25,Havells,1,1,2,0,4,10.0
+2024-25,SAS Research & Develop,11,0,2,0,13,10.0
+2024-25,Fractal Analytics,0,1,0,0,1,9.5
+2024-25,Oracle Fin Software Serv,7,5,7,0,19,9.35
+2024-25,Data Axle,1,1,3,0,5,9.25
+2024-25,Beghou Consulting,0,3,0,0,3,9.13
+2024-25,Accops Lev 2,0,0,1,1,2,9.0
+2024-25,HSBC,6,0,3,0,9,9.0
+2024-25,Promobi Technologies,1,0,2,0,3,9.0
+2024-25,Varian,3,0,0,0,3,9.0
+2024-25,Oceaneering,0,0,0,2,2,8.88
+2024-25,Helpshift Technologies,1,1,0,0,2,8.5
+2024-25,Quantiphi,7,0,1,0,8,8.5
+2024-25,Technip FMC,0,0,0,3,3,8.17
+2024-25,HashedIn,1,0,0,0,1,8.1
+2024-25,Accolite,2,0,0,0,2,8.0
+2024-25,Arconnet,6,0,0,0,6,8.0
+2024-25,Mahindra & Mahindra,0,0,0,0,0,8.0
+2024-25,Principal Global,1,4,0,0,5,8.0
+2024-25,Sarvatra,7,1,1,0,9,8.0
+2024-25,Sedemac Mechatronics,0,1,0,0,1,8.0
+2024-25,Vidyalai,0,1,0,0,1,8.0
+2024-25,Josh Software,0,1,1,0,2,7.85
+2024-25,Godrej,0,0,0,2,2,7.75
+2024-25,Deloitte,8,4,2,0,14,7.6
+2024-25,Infraspec,0,1,2,0,3,7.6
+2024-25,Kirloskar Oil Engines Ltd,0,0,0,2,2,7.26
+2024-25,Solytics Partners Lev 1,1,2,2,1,6,7.25
+2024-25,Western Union,1,6,0,0,7,7.25
+2024-25,Cognida,0,0,0,0,0,7.0
+2024-25,Equifax,2,2,0,0,4,7.0
+2024-25,Geminus Tech,3,2,0,0,5,7.0
+2024-25,Qualys,2,0,1,0,3,7.0
+2024-25,Tata Technologies,2,0,5,9,16,7.0
+2024-25,TCS Digital,2,0,0,0,2,7.0
+2024-25,NYEI Design,0,0,0,3,3,6.6
+2024-25,Equip9,0,0,0,0,0,6.5
+2024-25,L&T,0,0,0,3,3,6.5
+2024-25,Markytics,2,2,1,0,5,6.46
+2024-25,Asahi India Glass Ltd,0,0,0,0,0,6.0
+2024-25,Fanuc India,0,0,0,0,0,6.0
+2024-25,Mindstix,0,0,0,0,0,6.0
+2024-25,Rolling Arrays,1,0,1,0,2,6.0
+2024-25,Vanderlande,0,0,0,3,3,6.0
+2024-25,Vyom Drones (P) Ltd,0,0,0,1,1,6.0
+2024-25,Burns & McDonnell,0,0,0,0,0,5.6
+2024-25,Sidel,0,0,0,0,0,5.5
+2024-25,Academor,0,1,0,1,2,5.0
+2024-25,Sasken Communications,0,2,0,0,2,5.0
+2024-25,Eka Mobility,0,0,0,6,6,4.8
+2024-25,Accenture,9,14,2,2,27,4.5
+2024-25,Kirloskar Ferrous,0,0,0,1,1,4.5
+2024-25,Laser Technologies,0,0,0,1,1,4.5
+2024-25,Capgemini,7,4,1,0,12,4.25
+2024-25,Inteva,0,0,0,2,2,4.25
+2024-25,Accops Lev 3,1,7,0,0,8,4.0
+2024-25,Avaali Solutions,1,0,0,0,1,4.0
+2024-25,Cognizant Tech Solns,2,3,1,2,8,4.0
+2024-25,Solytics Partners Lev 2,0,1,0,0,1,4.0
+2024-25,Lumax,0,1,0,0,1,3.8
+2024-25,Sagar Defence,0,1,0,3,4,3.75
+2024-25,Excelr,0,3,1,0,1,3.5
+2024-25,TCS Ninja,5,17,4,0,26,3.3
+2024-25,Neilsoft,0,0,0,1,1,3.0
+2024-25,Tickoo Institute of Emerging Technologies,0,0,0,0,0,3.0
+2025-26,Zomato (Eternal),0,1,0,0,1,56.0
+2025-26,Microsoft,1,0,0,0,1,51.0
+2025-26,Google,1,1,0,0,2,38.75
+2025-26,Linkedin,1,0,0,0,1,37.0
+2025-26,Apple,2,0,0,0,2,36.93
+2025-26,Keychain,1,0,0,0,1,32.0
+2025-26,Amazon,1,1,2,0,4,29.53
+2025-26,Zendesk,1,0,0,0,1,26.0
+2025-26,CRED,0,1,0,0,1,24.0
+2025-26,Deutsche Bank,0,0,1,0,1,22.08
+2025-26,Commvault,0,0,0,0,0,22.0
+2025-26,Oracle Global DEV,1,3,0,0,4,21.9
+2025-26,Floqast,4,0,0,0,4,20.5
+2025-26,Zanskar,1,0,1,0,2,20.0
+2025-26,JP Morgan,1,0,0,0,1,19.75
+2025-26,Espressif,1,2,0,0,3,18.9
+2025-26,Mindtickle,3,0,1,0,4,18.5
+2025-26,Citi Corp Services,3,4,5,0,12,18.0
+2025-26,FPL,2,0,0,0,2,16.2
+2025-26,Addepar,1,0,0,0,1,16.0
+2025-26,Ittiam,2,0,1,0,3,16.0
+2025-26,Tarana Wireless,0,2,0,0,2,16.0
+2025-26,Media.net,0,0,0,0,0,14.5
+2025-26,ZS Associates,13,14,6,6,39,14.15
+2025-26,eQTechnologic,3,0,2,0,5,14.03
+2025-26,Tally Solutions,1,2,2,0,5,13.74
+2025-26,Barclays,4,4,3,0,11,13.5
+2025-26,Josh Technology - SDE,0,0,0,0,0,13.48
+2025-26,Mastercard,11,4,5,0,20,13.4
+2025-26,Pubmatic,0,0,0,0,0,13.27
+2025-26,Big Binary,0,0,0,0,0,13.0
+2025-26,UKG,3,0,2,0,5,12.7
+2025-26,info jade Level 1,0,0,1,0,1,12.5
+2025-26,UBS,5,1,0,0,6,12.5
+2025-26,Alliance Bernstein,1,0,0,0,1,12.17
+2025-26,Accops,0,0,0,0,0,12.0
+2025-26,Indus AI,0,0,0,2,2,12.0
+2025-26,Merck (MSD),3,1,0,1,5,12.0
+2025-26,Contentstack,1,0,0,0,1,11.77
+2025-26,Amgen,1,0,3,0,4,11.0
+2025-26,Eva Ad Ventures Pvt Ltd,0,1,0,0,1,11.0
+2025-26,info jade Level 2,0,2,0,0,2,11.0
+2025-26,Primaspot,0,0,0,0,0,11.0
+2025-26,Ideas,2,0,1,0,3,10.5
+2025-26,rocket Software,2,0,1,0,3,10.5
+2025-26,Jaro Education,0,0,0,0,0,10.16
+2025-26,My HQ,0,3,1,0,4,10.0
+2025-26,SAS R&D,0,0,0,0,0,10.0
+2025-26,Oracle Financial Services (Conslt),7,0,2,0,9,9.82
+2025-26,Solytics Level 1,0,5,2,3,10,9.25
+2025-26,TCS Prime,0,0,0,2,2,9.09
+2025-26,AGDATA,1,1,1,0,3,9.0
+2025-26,Siemens,0,0,0,1,1,9.0
+2025-26,Quantiphi,0,0,0,0,0,8.5
+2025-26,hasdein,0,0,0,0,0,8.1
+2025-26,Caizin,4,0,2,0,6,8.0
+2025-26,Havells,1,1,0,0,2,8.0
+2025-26,Icertis,0,1,0,0,1,8.0
+2025-26,Infraspec,0,1,1,0,2,8.0
+2025-26,Morphing Machine,0,0,0,0,0,8.0
+2025-26,Principal Global,0,1,0,0,1,8.0
+2025-26,Sarvatra,4,4,0,0,8,8.0
+2025-26,Godrej,0,0,0,0,0,7.87
+2025-26,Josh Software,0,0,0,0,0,7.85
+2025-26,Technip FMC,0,0,0,6,6,7.7
+2025-26,Deloitte,3,2,2,0,7,7.6
+2025-26,Reliance,0,0,0,2,2,7.5
+2025-26,Revature,1,0,0,0,1,7.5
+2025-26,Western Union,1,6,3,0,10,7.25
+2025-26,VE Commercial,0,0,0,1,1,7.2
+2025-26,Geminus tech,2,0,0,0,2,7.1
+2025-26,TCS Digital,1,3,0,1,5,7.09
+2025-26,Equifax Level 1,0,0,1,0,1,7.0
+2025-26,Proteus,0,1,0,0,1,7.0
+2025-26,Sail Point,4,4,2,0,10,7.0
+2025-26,Sensata,0,4,0,0,4,7.0
+2025-26,Solytics Level 2,2,3,2,0,7,7.0
+2025-26,Tata Technologies,0,4,0,4,8,7.0
+2025-26,Weskill,4,1,1,0,6,7.0
+2025-26,L&T,0,0,0,4,4,6.6
+2025-26,NYEI,0,0,0,1,1,6.6
+2025-26,Qualys,4,0,1,0,5,6.5
+2025-26,SkipperX,0,4,1,0,5,6.5
+2025-26,Allen,1,2,0,0,3,6.0
+2025-26,Launched Global,0,1,0,0,1,6.0
+2025-26,Prodap Solutions Level 1,0,2,0,0,2,6.0
+2025-26,Sedemac,0,0,0,1,1,6.0
+2025-26,Delatestates Profile 2,0,0,0,0,0,5.63
+2025-26,Engie,2,0,0,0,2,5.5
+2025-26,JSW,0,0,0,6,6,5.5
+2025-26,Equifax Level 2,0,0,0,0,0,5.4
+2025-26,Eleation,0,0,0,0,0,5.4
+2025-26,Josh Technology - SQA,0,0,0,0,0,5.39
+2025-26,Delatestates Profile 1,0,1,0,0,1,5.38
+2025-26,ICICI,0,6,2,0,8,5.0
+2025-26,Bluevine,0,0,0,0,0,4.8
+2025-26,Force Motors,0,0,0,1,1,4.8
+2025-26,Duncanengg,0,0,0,1,1,4.5
+2025-26,Godigit,1,0,0,0,1,4.5
+2025-26,Kirloskar Ferrous,0,0,0,0,0,4.5
+2025-26,SHL,1,0,0,0,1,4.5
+2025-26,Capgemini,2,4,2,0,8,4.25
+2025-26,JLL Mes Interns,0,3,0,2,5,4.25
+2025-26,Aviotron Aerospace,0,7,0,6,13,4.2
+2025-26,JLL Engineering Interns,0,1,0,2,3,4.0
+2025-26,Neova solutions,0,0,0,0,0,4.0
+2025-26,Prodap Solutions Level 2,3,0,0,0,3,4.0
+2025-26,Sagar Defence,0,0,0,6,6,4.0
+2025-26,Skillvedant,2,6,2,0,0,4.0
+2025-26,TCS Ninja,2,10,1,0,13,3.46

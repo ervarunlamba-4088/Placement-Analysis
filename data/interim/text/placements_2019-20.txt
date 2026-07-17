@@ -1,0 +1,89 @@
+                                     PLACEMENT DETAILS
+
+PLACEMENTS: B.E 2019-20
+
+                                          CTC            No of Students Placed
+ Sr No             Name of Firm          (Rs in   Comp    E&TC        IT       Mech   Total
+                                          LPA)
+  1      Accenture ASE                    4.50     12       27        4        6       49
+         Accenture FSE                   6.50      4        0         2        0       6
+  2      Accops                          8.00      2        0         0        0       2
+  3      Aditya Birla                    13.00     4        1         1        0       6
+  4      Alfa Laval                      3.00      0        0         0        3       3
+  5      Amazon                          28.00     2        0         3        0       5
+  6      Amdocs                          4.00      2        5         0        0       7
+  7      Avalara Technologies - Lev 1    15.00     1        0         0        0       1
+         Avalara Technologies - Lev 2    10.00     1        0         0        0       1
+  8      Barclays                        8.00      7        0         2        0       9
+  9      Blue Bricks                     8.15      0        0         2        0       2
+  10     BMTG Advisors India             6.00      0        0         0        1       1
+  11     Browser Stack                   16.00     1        0         0        0       1
+  12     Byju's                          10.00     0        0         0        1       1
+  13     Capgemini-Lev 1                 3.80      6        18        3        13      39
+         Capgemini-Lev 2                 6.80      0        0         1        0       1
+  14     CLSA                            8.00      2        0         2        0       4
+  15     Coffee Day                      3.40      0        0         0        4       4
+  16     Credit Suisse                   11.00     4        0         6        0       10
+  17     CRG Solutions                   3.80      0        2         0        0       2
+  18     Daikin India                    4.50      0        0         0        1       1
+  19     Deloitte USI                    7.60      4        2         4        0       10
+  20     Deloitte India                  6.20      0        5         1        0       6
+  21     eGain Communications            4.00      0        0         0        0       0
+  22     EXFO                            3.50      0        1         0        0       1
+  23     FACE                            2.90      0        0         0        4       4
+  24     FIGmd India - Lev 1             12.00     1        0         3        0       4
+         FIGmd India - Lev 2             10.00     0        1         0        0       1
+         FIGmd India - Lev 3             8.00      8        1         1        0       10
+  25     Forbes Marshall                 6.00      0        1         0        1       2
+  26     Fractal Analytics               10.50     2        2         2        1       7
+  27     Garrett Motion                  5.50      0        0         0        1       1
+  28     Godrej                          5.50      0        0         0        2       2
+  29     Goldman Sachs                   23.00     0        0         1        0       1
+  30     Hewlett PackardEnterprise       5.50      0        1         0        0       1
+  31     HSBC                            7.00      7        3         1        0       11
+  32     Icertis                         8.00      2        0         3        0       5
+  33     Ignite solutions                4.00      0        0         0        0       0
+  34     ION Trading                     12.00     2        0         0        0       2
+                                      CTC            No of Students Placed
+Sr No             Name of Firm       (Rs in   Comp    E&TC        IT       Mech   Total
+                                      LPA)
+ 35     Josh Software                 7.40     4        0         0        0        4
+ 36     Khodiyar Group               4.00      0        0         0        0      1(ME)
+ 37     KPIT Technologies            5.50      2        4         0        0        6
+ 38     L&T Infotech-Lev 1           5.00      3        21        3        8       35
+        L&T Infotech-Lev 2           6.50      1        3         2        0        6
+ 39     Lead School                  10.00     2        0         0        0        2
+ 40     Merkle Sokrati               4.38      0        0         0        0        0
+ 41     Microsoft                    39.00     1        0         0        0        1
+ 42     Mindstix                     4.00      1        1         0        0        2
+ 43     Mu Sigma                     7.00      4        0         3        0        7
+ 44     Onix Capital                 3.00      0        1         0        1        2
+ 45     Oracle Fin Services S/w      6.40      5        7         5        0       17
+ 46     Osmosys                      4.20      0        2         2        0        4
+ 47     Persistent Systems - Lev 1   6.41      3        0         1        0        4
+        Persistent Systems - Lev 2   4.41      18       0         6        0       25
+ 48     Philips                      10.00     0        1         0        2        3
+ 49     Praj Industries              4.00      0        0         0        1        1
+ 50     Quantiphi (ML)               9.50      2        0         0        0        2
+        Quantiphi (Other roles)      8.50      4        0         1        0        5
+ 51     Raja Software Labs           5.00      0        0         0        0        0
+ 52     Sahaj Software               9.40      2        0         0        0        2
+ 53     Saint Gobain                 6.30      0        0         0        2        2
+ 54     Schlumberger- Lev 1          8.80      7        4         2        0       13
+        Schlumberger - Lev 2         6.11      0        2         0        0        2
+ 55     Seclore                      7.20      0        1         0        0        1
+ 56     TCS Digital                  7.00      6        3         2        0       11
+ 57     TCS Ninja                    3.40      8        26        2        5       41
+ 58     Technip FMC                  6.00      0        0         0        6        6
+ 59     Techracers                   5.15      1        0         0        0        1
+ 60     Teradata                     8.94      0        0         1        0        1
+ 61     TIAA                         7.00      10       0         3        0       13
+ 62     UBS                          10.50     2        1         2        0        5
+ 63     Udchalo                      10.70     1        0         1        0        2
+ 64     Value Labs                   4.50      0        1         0        0        1
+ 65     VMware                       10.00     2        0         1        0        3
+ 66     Vodafone Shared Serv         4.25      2        10        1        0       13
+ 67     Winjit Technologies          6.63      1        0         0        0        1
+ 68     Xpanxion International       7.00      1        0         1        0        2
+ 69     ZS Associates                8.93      5        3         2        0       10
+

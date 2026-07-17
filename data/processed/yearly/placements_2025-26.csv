@@ -1,0 +1,111 @@
+Sr_No,Company,Comp,ETC,IT,Mech,Total_Placed,CTC_Lakh
+1,Zomato (Eternal),0,1,0,0,1,56.0
+2,Microsoft,1,0,0,0,1,51.0
+3,Google,1,1,0,0,2,38.75
+4,Linkedin,1,0,0,0,1,37.0
+5,Apple,2,0,0,0,2,36.93
+6,Keychain,1,0,0,0,1,32.0
+7,Amazon,1,1,2,0,4,29.53
+8,Zendesk,1,0,0,0,1,26.0
+9,CRED,0,1,0,0,1,24.0
+10,Deutsche Bank,0,0,1,0,1,22.08
+11,Commvault,0,0,0,0,0,22.0
+12,Oracle Global DEV,1,3,0,0,4,21.9
+13,Floqast,4,0,0,0,4,20.5
+14,Zanskar,1,0,1,0,2,20.0
+15,JP Morgan,1,0,0,0,1,19.75
+16,Espressif,1,2,0,0,3,18.9
+17,Mindtickle,3,0,1,0,4,18.5
+18,Citi Corp Services,3,4,5,0,12,18.0
+19,FPL,2,0,0,0,2,16.2
+20,Addepar,1,0,0,0,1,16.0
+21,Ittiam,2,0,1,0,3,16.0
+22,Tarana Wireless,0,2,0,0,2,16.0
+23,Media.net,0,0,0,0,0,14.5
+24,ZS Associates,13,14,6,6,39,14.15
+25,eQTechnologic,3,0,2,0,5,14.03
+26,Tally Solutions,1,2,2,0,5,13.74
+27,Barclays,4,4,3,0,11,13.5
+28,Josh Technology - SDE,0,0,0,0,0,13.48
+29,Mastercard,11,4,5,0,20,13.4
+30,Pubmatic,0,0,0,0,0,13.27
+31,Big Binary,0,0,0,0,0,13.0
+32,UKG,3,0,2,0,5,12.7
+33,info jade Level 1,0,0,1,0,1,12.5
+34,UBS,5,1,0,0,6,12.5
+35,Alliance Bernstein,1,0,0,0,1,12.17
+36,Accops,0,0,0,0,0,12.0
+37,Indus AI,0,0,0,2,2,12.0
+38,Merck (MSD),3,1,0,1,5,12.0
+39,Contentstack,1,0,0,0,1,11.77
+40,Amgen,1,0,3,0,4,11.0
+41,Eva Ad Ventures Pvt Ltd,0,1,0,0,1,11.0
+42,info jade Level 2,0,2,0,0,2,11.0
+43,Primaspot,0,0,0,0,0,11.0
+44,Ideas,2,0,1,0,3,10.5
+45,rocket Software,2,0,1,0,3,10.5
+46,Jaro Education,0,0,0,0,0,10.16
+47,My HQ,0,3,1,0,4,10.0
+48,SAS R&D,0,0,0,0,0,10.0
+49,Oracle Financial Services (Conslt),7,0,2,0,9,9.82
+50,Solytics Level 1,0,5,2,3,10,9.25
+51,TCS Prime,0,0,0,2,2,9.09
+52,AGDATA,1,1,1,0,3,9.0
+53,Siemens,0,0,0,1,1,9.0
+54,Quantiphi,0,0,0,0,0,8.5
+55,hasdein,0,0,0,0,0,8.1
+56,Caizin,4,0,2,0,6,8.0
+57,Havells,1,1,0,0,2,8.0
+58,Icertis,0,1,0,0,1,8.0
+59,Infraspec,0,1,1,0,2,8.0
+60,Morphing Machine,0,0,0,0,0,8.0
+61,Principal Global,0,1,0,0,1,8.0
+62,Sarvatra,4,4,0,0,8,8.0
+63,Godrej,0,0,0,0,0,7.87
+64,Josh Software,0,0,0,0,0,7.85
+65,Technip FMC,0,0,0,6,6,7.7
+66,Deloitte,3,2,2,0,7,7.6
+67,Reliance,0,0,0,2,2,7.5
+68,Revature,1,0,0,0,1,7.5
+69,Western Union,1,6,3,0,10,7.25
+70,VE Commercial,0,0,0,1,1,7.2
+71,Geminus tech,2,0,0,0,2,7.1
+72,TCS Digital,1,3,0,1,5,7.09
+73,Equifax Level 1,0,0,1,0,1,7.0
+74,Proteus,0,1,0,0,1,7.0
+75,Sail Point,4,4,2,0,10,7.0
+76,Sensata,0,4,0,0,4,7.0
+77,Solytics Level 2,2,3,2,0,7,7.0
+78,Tata Technologies,0,4,0,4,8,7.0
+79,Weskill,4,1,1,0,6,7.0
+80,L&T,0,0,0,4,4,6.6
+81,NYEI,0,0,0,1,1,6.6
+82,Qualys,4,0,1,0,5,6.5
+83,SkipperX,0,4,1,0,5,6.5
+84,Allen,1,2,0,0,3,6.0
+85,Launched Global,0,1,0,0,1,6.0
+86,Prodap Solutions Level 1,0,2,0,0,2,6.0
+87,Sedemac,0,0,0,1,1,6.0
+88,Delatestates Profile 2,0,0,0,0,0,5.63
+89,Engie,2,0,0,0,2,5.5
+90,JSW,0,0,0,6,6,5.5
+91,Equifax Level 2,0,0,0,0,0,5.4
+92,Eleation,0,0,0,0,0,5.4
+93,Josh Technology - SQA,0,0,0,0,0,5.39
+94,Delatestates Profile 1,0,1,0,0,1,5.38
+95,ICICI,0,6,2,0,8,5.0
+96,Bluevine,0,0,0,0,0,4.8
+97,Force Motors,0,0,0,1,1,4.8
+98,Duncanengg,0,0,0,1,1,4.5
+99,Godigit,1,0,0,0,1,4.5
+100,Kirloskar Ferrous,0,0,0,0,0,4.5
+101,SHL,1,0,0,0,1,4.5
+102,Capgemini,2,4,2,0,8,4.25
+103,JLL Mes Interns,0,3,0,2,5,4.25
+104,Aviotron Aerospace,0,7,0,6,13,4.2
+105,JLL Engineering Interns,0,1,0,2,3,4.0
+106,Neova solutions,0,0,0,0,0,4.0
+107,Prodap Solutions Level 2,3,0,0,0,3,4.0
+108,Sagar Defence,0,0,0,6,6,4.0
+109,Skillvedant,2,6,2,0,0,4.0
+110,TCS Ninja,2,10,1,0,13,3.46
